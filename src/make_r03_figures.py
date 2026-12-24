@@ -22,7 +22,7 @@ ax[1].bar(range(3),passn,color='#18778b',label='Gate possible');ax[1].bar(range(
 for i,n in enumerate(passn):
  if n:ax[1].text(i,n/2,str(n),ha='center',va='center',color='white',fontweight='bold')
  if 14-n:ax[1].text(i,n+(14-n)/2,str(14-n),ha='center',va='center',color='#66371c',fontweight='bold')
-ax[1].set_xticks(range(3),labs,rotation=12);ax[1].set_ylim(0,15);ax[1].set_ylabel('Calibration scopes');ax[1].set_title('Nonnegative-support gate');ax[1].legend(frameon=False,fontsize=8,loc='lower center',bbox_to_anchor=(.5,-.34),ncol=1)
+ax[1].set_xticks(range(3),labs);ax[1].set_ylim(0,15);ax[1].set_ylabel('Calibration scopes');ax[1].set_title('Nonnegative-support gate')
 fig.tight_layout();fig.savefig(out/'r03_pv_repair_gate.pdf',bbox_inches='tight');fig.savefig(out/'r03_pv_repair_gate.png',dpi=180,bbox_inches='tight');plt.close(fig)
 # Holdout error chart: identical modal under all three policies; primary range transfer block error.
 T=pd.read_csv(ROOT/'results/pv_repaired_transfer.csv');S=pd.read_csv(ROOT/'results/pv_fuzziness_transfer.csv')
