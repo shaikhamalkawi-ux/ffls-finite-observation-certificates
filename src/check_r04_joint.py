@@ -55,6 +55,9 @@ def main():
             assert obnd==F(row[name+'_lo_exact']) and ubnd==F(row[name+'_hi_exact'])
             assert int(all(aa[0]>=0 for aa in y))==int(row[name+'_gate'])
         cnt['bound_and_gate_replays']+=1;cnt['row_corner_replays']+=len(gaps)
+        if row['variant']=='crisp':
+            assert F(row['cart_lo_exact'])>0 and row['original_cart_status']=='infeasible'
+            cnt['cart_infeasibility_analytic']+=1
     for row in read('r04_minimax.csv'):
         assert row['status']=='exact';rr=sum(d[row['site']][row['scope']],[]);x=q(row['x']);delta=F(row['radius']);du=q(row['dual']);basis=list(map(int,json.loads(row['basis'])))
         assert delta>=0 and len(rr)==int(row['n']);assert max(abs(u*x[0]+v*x[1]-p) for u,v,p in rr)==delta

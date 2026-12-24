@@ -20,7 +20,7 @@ for k,site in enumerate(sites):
 fig.savefig(P/'r04_bounds.pdf',bbox_inches='tight',pad_inches=.035);fig.savefig(P/'r04_bounds.png',dpi=220,bbox_inches='tight',pad_inches=.035);plt.close(fig)
 fig,ax=plt.subplots(1,2,figsize=(7.15,2.35),layout='constrained')
 for k,site in enumerate(sites):
- a=ax[k]; b=t[t.site==site]; xs=np.arange(4)
+ a=ax[k]; b=t[t.site==site]; xs=np.array([0,1,5,10])
  for model,label,col,marker in [('modal_crisp','Modal crisp','#b85b30','s'),('modal_spread','Modal spread','#126b71','o'),('ols','OLS','#586575','^'),('minimax','Minimax','#8e62a5','D')]:
   g=b[b.model==model];rates=[100*g[f'cover{e}'].sum()/g.n.sum() for e in [0,1,5,10]]
   a.plot(xs,rates,label=label,color=col,marker=marker,ms=4)
