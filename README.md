@@ -31,6 +31,7 @@ Lobato-Nostroza et al., Metrology 2023, 3, 347–364, https://doi.org/10.3390/me
     python src/check_r03.py
     python src/group_faults.py
     python src/make_r03_app_data.py
+    python src/make_r03_figures.py
     python -m unittest discover -s tests -v
     node tests/test_app.js
     node tests/test_app_r03.js
