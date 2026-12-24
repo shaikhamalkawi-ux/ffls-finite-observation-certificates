@@ -1,0 +1,5 @@
+envelope,lambda,test_n,true_admitted,unique_correct,unique_wrong,ambiguous,outside,class_boxes_disjoint
+minmax,0,886,869,188,14,681,3,0
+minmax,1,886,874,178,9,696,3,0
+q05q95,0,886,576,215,70,361,240,0
+q05q95,1,886,617,225,69,392,200,0

@@ -5,3 +5,8 @@ __pycache__/
 *.out
 *.fls
 *.fdb_latexmk
+data/Session_data.xlsx
+paper/
+source_evidence/
+qa/
+__pycache__/

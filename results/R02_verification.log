@@ -1,0 +1,18 @@
+test_box_overlap_equivalence (test_finite_audit.ExactAudit.test_box_overlap_equivalence) ... ok
+test_closed_boundary (test_finite_audit.ExactAudit.test_closed_boundary) ... ok
+test_cost (test_finite_audit.ExactAudit.test_cost) ... ok
+test_frontier (test_finite_audit.ExactAudit.test_frontier) ... ok
+test_label_target (test_finite_audit.ExactAudit.test_label_target) ... ok
+test_optimum_by_direct_boxes (test_finite_audit.ExactAudit.test_optimum_by_direct_boxes) ... ok
+test_parent (test_finite_audit.ExactAudit.test_parent) ... ok
+test_asymmetry_closed (test_robust_audit.RobustTests.test_asymmetry_closed) ... ok
+test_duplicate_observables (test_robust_audit.RobustTests.test_duplicate_observables) ... ok
+test_errors_erasures_exhaustive (test_robust_audit.RobustTests.test_errors_erasures_exhaustive) ... ok
+test_optimization_milp (test_robust_audit.RobustTests.test_optimization_milp) ... ok
+test_parent_matches_R01 (test_robust_audit.RobustTests.test_parent_matches_R01) ... ok
+test_strict_threshold_and_decoder (test_robust_audit.RobustTests.test_strict_threshold_and_decoder) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 9.054s
+
+OK
