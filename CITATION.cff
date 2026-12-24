@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "For the finite benchmark source, cite the parent IEEE Access article. Cite this software version for the observation-selection calculations."
+title: "Finite FFLS Observation Certificates"
+type: software
+version: "0.1.0"
+date-released: "2026-12-25"
+authors:
+  - family-names: Malkawi
+    given-names: Ghassan
+repository-code: "https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates"
+license: CC0-1.0
+references:
+  - type: article
+    title: "Verified Cardinality of Fully Fuzzy Linear Systems: A Certified Diagnostic Framework for Finite and Underdetermined Engineering Benchmarks"
+    authors:
+      - family-names: Malkawi
+        given-names: Ghassan
+      - family-names: Elsayed
+        given-names: Ahmed Abdelaziz
+      - family-names: Kamalov
+        given-names: Firuz
+      - family-names: Hussein
+        given-names: Bakeel
+      - family-names: Adnan
+        given-names: Eyad
+    doi: "10.1109/ACCESS.2026.3742651"
+    year: 2026
