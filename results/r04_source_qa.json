@@ -1,0 +1,188 @@
+{
+  "swiss_zip_sha": "40cafe384c991d8f81bc9f05e2bccbb4922a58635a09d1834c9e71aaa81e2f6b",
+  "swiss_total": {
+    "raw": 36449,
+    "out_of_window": 4479,
+    "selected": 26103,
+    "missing_or_unparseable": 1540,
+    "below_gate": 4327
+  },
+  "swiss_months": {
+    "2018-07": {
+      "raw": 3372,
+      "out_of_window": 645,
+      "selected": 2370,
+      "block_0": 1165,
+      "missing_or_unparseable": 274,
+      "block_1": 1205,
+      "below_gate": 83
+    },
+    "2018-08": {
+      "raw": 3626,
+      "out_of_window": 650,
+      "selected": 2708,
+      "block_0": 1420,
+      "missing_or_unparseable": 87,
+      "block_1": 1288,
+      "below_gate": 181
+    },
+    "2018-09": {
+      "raw": 3293,
+      "out_of_window": 430,
+      "missing_or_unparseable": 65,
+      "below_gate": 105,
+      "selected": 2693,
+      "block_0": 1367,
+      "block_1": 1326
+    },
+    "2018-10": {
+      "raw": 2753,
+      "out_of_window": 273,
+      "below_gate": 547,
+      "missing_or_unparseable": 189,
+      "selected": 1744,
+      "block_0": 952,
+      "block_1": 792
+    },
+    "2018-11": {
+      "raw": 2502,
+      "out_of_window": 81,
+      "below_gate": 1144,
+      "missing_or_unparseable": 218,
+      "selected": 1059,
+      "block_0": 627,
+      "block_1": 432
+    },
+    "2018-12": {
+      "raw": 2198,
+      "selected": 1912,
+      "block_0": 1083,
+      "missing_or_unparseable": 87,
+      "block_1": 829,
+      "below_gate": 199
+    },
+    "2019-01": {
+      "raw": 2398,
+      "selected": 1953,
+      "block_0": 1049,
+      "missing_or_unparseable": 133,
+      "block_1": 904,
+      "below_gate": 310,
+      "out_of_window": 2
+    },
+    "2019-02": {
+      "raw": 2536,
+      "below_gate": 255,
+      "missing_or_unparseable": 109,
+      "out_of_window": 78,
+      "selected": 2094,
+      "block_0": 1144,
+      "block_1": 950
+    },
+    "2019-03": {
+      "raw": 3273,
+      "out_of_window": 321,
+      "selected": 2459,
+      "block_0": 1252,
+      "block_1": 1207,
+      "below_gate": 334,
+      "missing_or_unparseable": 159
+    },
+    "2019-04": {
+      "raw": 3489,
+      "out_of_window": 609,
+      "selected": 2191,
+      "block_0": 1177,
+      "block_1": 1014,
+      "missing_or_unparseable": 55,
+      "below_gate": 634
+    },
+    "2019-05": {
+      "raw": 3680,
+      "out_of_window": 712,
+      "selected": 2542,
+      "block_0": 1332,
+      "missing_or_unparseable": 41,
+      "block_1": 1210,
+      "below_gate": 385
+    },
+    "2019-06": {
+      "raw": 3329,
+      "out_of_window": 678,
+      "selected": 2378,
+      "block_0": 1208,
+      "block_1": 1170,
+      "missing_or_unparseable": 123,
+      "below_gate": 150
+    }
+  },
+  "members": {
+    "IEA_Task13_2018_07.csv": "40d84aaea31995b619dcd86fdd2a42d5ae0c35e75b53fe4bad3cd5369f858a4b",
+    "IEA_Task13_2018_08.csv": "7d60fef02c0ee3bc79fc45a8dccadf651410a40e5c69b5c376e9f322dd2c7078",
+    "IEA_Task13_2018_09.csv": "70a4dfb83b0683cb9798d281a3d40218919b7c9728c38c84b68248b30dd77c99",
+    "IEA_Task13_2018_10.csv": "bfb2abb07102c21f1768b45c767a1d38b8f27ec244dceaa3174961c328de8ca2",
+    "IEA_Task13_2018_11.csv": "b892f2c27b4cc4fdce41e49cf6773b0e07eb3680ea07faf1d0ba7e4c00ff77ea",
+    "IEA_Task13_2018_12.csv": "ae8529c2df0fe6c1c2b6cbdc439bf8fce8c8166f39a1364d1c5fbc5795aa1ab8",
+    "IEA_Task13_2019_01.csv": "9240ad21d8a4c529ff73889291f350feda05fa49198f59ed0ed7f420a8acbcd1",
+    "IEA_Task13_2019_02.csv": "5d9052381abe2a4ef5dc1a7719037dd0c4580477a6ae3c5fd662e53aa16dc896",
+    "IEA_Task13_2019_03.csv": "3bed31381767e2150379da41e0a178ef506e80ff9b367acf2bb48e013054e36d",
+    "IEA_Task13_2019_04.csv": "420ffbd8b1ba5ecf2cb00b7df9de1a0c2bcb14fb1544cf5978a3dff799e01ce2",
+    "IEA_Task13_2019_05.csv": "cf766fab6630400a52bc083d56fd438a16ae79a54cf237e5e0f87ec6ebcb4d06",
+    "IEA_Task13_2019_06.csv": "b73de2ca0993b3faa62ae94a8961cb98ced0680cdaf27fed104711a4a1aa0f4e"
+  },
+  "mexico_selected": 1248,
+  "mexico_units": {
+    "15": [
+      48,
+      48
+    ],
+    "16": [
+      48,
+      48
+    ],
+    "17": [
+      48,
+      48
+    ],
+    "18": [
+      48,
+      48
+    ],
+    "19": [
+      48,
+      48
+    ],
+    "20": [
+      48,
+      48
+    ],
+    "21": [
+      48,
+      48
+    ],
+    "22": [
+      48,
+      48
+    ],
+    "23": [
+      48,
+      48
+    ],
+    "24": [
+      48,
+      48
+    ],
+    "25": [
+      48,
+      48
+    ],
+    "26": [
+      48,
+      48
+    ],
+    "27": [
+      48,
+      48
+    ]
+  }
+}

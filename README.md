@@ -1,42 +1,29 @@
-# Exact FFLS solvability and resilient observation certificates (R03)
-**R03 — 2026-12-25.** Conference research code, not a safety-critical decision tool. Public implementation for the original IEEE Access finite-cardinality paper and the conference follow-up; R01/R02 remain in Git history. R02 code snapshot: https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates/commit/139682d52af41ddaf078fe18dc159667d109568a.
+# Dependence-preserving FFLS support and observation certificates (R04)
 
-## Main R03 contribution
-R02 separates a known finite candidate list under declared interval and coordinate-fault budgets. R03 connects real measured coefficients and independently recorded output summaries to 2×2 FFLS using the parent endpoint/min-max triangular multiplication, and closes the model-feasibility gate first. For nonsingular modal 2×2 systems, rational active-corner branch enumeration and polyhedral feasibility classify zero, finite, or continuum solutions; singular modal systems are unresolved (not claimed infeasible). The solver handles endpoints of either sign and degenerate equality branches. A modeled endpoint-repair radius is computed by exact rational primal/dual LP verification or exact Fourier–Motzkin projection; alternative branch numerical LPs and direct substitution independently check results. The exact outward-gap lower bound and a physical nonnegative-support gate use monotonicity under interval inclusion. Partitioned group faults require 2t+s+1 disjoint groups, not scalar channels.
+**R04 — 2026-12-25.** Conference research code (draft, author list pending). Continuation of R03 and the parent paper [Verified Cardinality of Fully Fuzzy Linear Systems](https://doi.org/10.1109/ACCESS.2026.3742651). Original endpoint/min–max FFLS arithmetic remains distinct from the dependence-preserving joint-support extension. R03 methodology/results retained in README_R03.md and Git history.
 
-## Independent measured PV source
-Lobato-Nostroza et al., Metrology 2023, 3, 347–364, https://doi.org/10.3390/metrology3040021. Repository https://github.com/gmarxcc/On-Site-Environmental-Electrical-Measurements-PV, file med.csv, pinned commit 4724f237bf3b750a7a046a667ef5508c2c95f666, blob 2d8db4ff56f4ca842a290ff04cce834eebbde856, SHA256 45170b9338a1afdb90112851776a704938a92de5b2803b9d2f0c8522905f8205. 4,065 original records, 13 complete days, 1,248 daylight rows in the prespecified fitting windows, source clock/day labels only. Real light, temperature and power data form A and b through nearest-rank summaries, with no measured voltage/current used as predictors. Lux is not irradiance; this is a physically motivated empirical response model, not a calibrated PVWatts implementation.
+## What changed in R04
+- Two independent measurement campaigns: Mexico (Lobato-Nostroza et al., 2023, https://doi.org/10.3390/metrology3040021, 4,065 raw records, 1,248 selected) and SUPSI Switzerland ([IEA-PVPS Task 13 module validation dataset](https://pvpmc.sandia.gov/datasets/iea-pvps-task-13-module-validation-dataset/), 36,449 available raw records, 26,103 selected; July 2018–June 2019). No Qatar data. The Swiss archive was reused from the investigator's previous source recovery, independent of Mexico, not new measurement collection.
+- 27 calibration scopes (13 Mexico days + pooled seven-day training; 12 Switzerland months + pooled six-month training). Scope counts include overlapping pooled scopes and retrospective test-period recalibration for diagnostics; not independent trials. Mean-modal, min–mean–max triangles are distinct from R03 median models.
+- All 27 original Cartesian two-variable FFLS exactly infeasible. Two minimum-support variants per scope compare Cartesian independent coordinates with actual paired covariate rows. All 54 joint spans strictly narrower. Nonnegative-support possibility rises from 6/54 to 50/54, but is not observed solution validity. Exact lower and upper discrepancy bounds coincide for 38/54 joint variants; the other 16 are only brackets. For the crisp narrowest model 20/27 positive outward gaps certify joint exact-envelope infeasibility, and the seven zero-lower-bound cases remain unresolved. For the spread minimum 22/27 infeasible by this bound.
+- Aligned row response and shared crisp coefficient contracts: 27 exact rational primal/dual minimax certificates. The Swiss pooled radius is 406.749 W. At frozen spread, 2,701/13,617 Swiss heldout rows and 234/576 Mexican heldout rows intersect the observed point. Neither dataset establishes metrological coverage; Swiss OLS has lower descriptive row MAE.
+- Six selected Swiss records report Pm > Voc × Isc, a necessary-bound anomaly for a monotone first-quadrant I-V curve. Kept in primary results. Outcome-triggered sensitivity only removes these six, changes pooled Swiss minimax radius to 167.422 W; model discrepancy still material. No raw measurement altered.
+- Exact independent replay: 54 bound/gate cases, 81,018 row-corner checks (overlapping scopes and variants), 27 minimax primal/dual witnesses and 48 heldout output rows. 25 Python tests, 38 original scalar and 28 grouped JS comparisons, 54 R04 case data checks. See logs and PROTOCOL_R04.md; initial design was fixed before solving, physical consistency sensitivity added after primary results.
 
-### Results: fail closed rather than invent solutions
-- All 42 unmodified measured systems were exactly infeasible across 3 summary policies and 14 scopes; independent numerical LP tests confirmed all 378 active branches infeasible.
-- Minimal endpoint discrepancy preserving modal equations: 41/42 repaired systems have a unique solution, one has a continuum. The minimum-width tie rule gives zero unknown endpoint width each time. For range summaries, median radius 5.469 W (range 3.821–10.910 W). No input record is modified.
-- A subsequent training-only IQR spread-floor stress (halfwidths 0.12 and 0.035 W per normalized basis unit) gives genuine nondegenerate canonical fuzzy response coefficients, with 41 unique eligible sets and one continuum; range median radius 6.003 W. This is a model stress, not a sensor uncertainty estimate.
-- Analytical outward-gap bound matches the exact branch optimum in all 84 repair cases. Nonnegative power support is impossible in 26/42 scopes per repair variant with fixed modal equations, even at arbitrary endpoint repair radius. This is a structural physical gate, not a measured negative power claim.
-- Six heldout days, 35 evaluable finite prediction catalogues per variant (one continuum canonical prediction reported separately): no finite catalogue matched all heldout block summaries at any tested width up to 1 W. Singletons have no nontrivial separation certificate. Pooled modal row MAE 0.569 W versus OLS 0.595 W; preceding-day 0.620 vs 0.582 W. Row MAE is not fuzzy interval validity.
-- Original R02 independent Swiss DESL–EPFL archive replay 1,878 sessions retained, but is not a station FFLS solution set.
-- 21 Python tests (including parent Reserve 5/5, 784 corner checks, generated membership and 400 grouped receive contracts), 38 R02 JS checks, R03 group and data checks. Exact independently recomputed 170 repaired witnesses incl. canonical, 2 continuum midpoints; one full rational FM optimum cross-check. See results logs and CSVs.
+## Sources and reproduction
+The Swiss official site lists 12 monthly CSVs, and Annex 1 of IEA-PVPS T13-20:2020 documents the outdoor campaign. source_evidence/R04_SWISS_SOURCE_MANIFEST.json identifies original month filenames, official URLs, and exact SHA-256 hashes verified for the recovered archive. Use the original months from the source or a byte-matching archival copy. Run python src/download_r04_swiss.py to check each month hash; alternatively use the --local /path/to/official-monthly-files flag. Publisher updates or different bytes are not silently accepted. The archival ZIP itself matches 40cafe384c991d8f81bc9f05e2bccbb4922a58635a09d1834c9e71aaa81e2f6b; a re-created ZIP may differ in container metadata. Raw files not publicly reposted without verified terms, and no private Drive URLs are exposed. Imported Swiss measurements are not an indoor characterization matrix, an uncertainty reference or multiple independent modules.
 
-## Reproduction
     python -m pip install -r requirements.txt
-    python src/download_ev.py
     python src/download_pv.py
-    python src/finite_audit.py
-    python src/robust_audit.py
-    python src/ev_replay.py
-    python src/check_ev.py
-    python src/make_app_data.py
-    python src/pv_ffls.py
-    python src/pv_repair.py
-    python src/pv_fuzziness.py
-    python src/check_r03.py
-    python src/group_faults.py
-    python src/make_r03_app_data.py
-    python src/make_r03_figures.py
+    python src/download_r04_swiss.py
+    python src/r04_joint_support.py
+    python src/r04_metrology_sensitivity.py
+    python src/check_r04_joint.py
+    python src/make_r04_app_data.py
+    python src/make_r04_figures.py
     python -m unittest discover -s tests -v
     node tests/test_app.js
     node tests/test_app_r03.js
+    node tests/test_r04_app.js
 
-Live app: https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/ . R03 selects measured scope, policy, original infeasible system, both repair modes, physical gate, exact rational inputs and outputs, heldout transfer, and group fault certificate. R02 scalar tool and recorded EV replay retained. The static R03 PV panel uses verified offline-computed case results; Python performs actual exact FFLS solving/repair. No data are uploaded by the app. Parent publication https://doi.org/10.1109/ACCESS.2026.3742651 and source https://github.com/shaikhamalkawi-ux/ffls-verified-cardinality. Original R02 methodology and attribution: README_R02.md and PROTOCOL_R02.md.
-
-## Data and rights
-Original code CC0 1.0. Source data are not reposted; download pinned originals and verify SHA; original source authors and rights are retained. Only derived summaries, modeled outputs, analysis and test logs are public. Cite the original dataset article, parent FFLS publication, and this code revision. Protocol R03A was locked before computation; R03B/C/D are explicitly outcome-triggered exploratory extensions. No physical coefficient truth, confidence coverage, generalization across plants, or conference acceptance is implied. Authorship and disclosure pending final user review.
+Prior R01/R02/R03 reproduction instructions: README_R03.md, README_R02.md and protocols. Code and derived summaries: CC0 for original code only; third-party source rights retained. Source data, sensor uncertainty, physical truth and prospective prediction are separate. Online application is a research tool using offline exact measured case results, not an online FFLS solver for arbitrary PV data. Visit https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/ .

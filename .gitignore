@@ -11,3 +11,6 @@ source_evidence/
 qa/
 __pycache__/
 data/med.csv
+
+data/Switzerland_Task13_2018_07_to_2019_06_VERIFIED.zip
+!source_evidence/R04_SWISS_SOURCE_MANIFEST.json

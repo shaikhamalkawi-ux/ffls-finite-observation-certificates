@@ -1,0 +1,30 @@
+test_continuum (test_ffls3.FFLS3.test_continuum) ... ok
+test_corner_grid (test_ffls3.FFLS3.test_corner_grid) ... ok
+test_generated_membership (test_ffls3.FFLS3.test_generated_membership) ... ok
+test_group_exhaustive (test_ffls3.FFLS3.test_group_exhaustive) ... ok
+test_poly_degenerate_singleton (test_ffls3.FFLS3.test_poly_degenerate_singleton) ... ok
+test_repair_rational (test_ffls3.FFLS3.test_repair_rational) ... ok
+test_reserve (test_ffls3.FFLS3.test_reserve) ... ok
+test_unique_zero_singular (test_ffls3.FFLS3.test_unique_zero_singular) ... ok
+test_box_overlap_equivalence (test_finite_audit.ExactAudit.test_box_overlap_equivalence) ... ok
+test_closed_boundary (test_finite_audit.ExactAudit.test_closed_boundary) ... ok
+test_cost (test_finite_audit.ExactAudit.test_cost) ... ok
+test_frontier (test_finite_audit.ExactAudit.test_frontier) ... ok
+test_label_target (test_finite_audit.ExactAudit.test_label_target) ... ok
+test_optimum_by_direct_boxes (test_finite_audit.ExactAudit.test_optimum_by_direct_boxes) ... ok
+test_parent (test_finite_audit.ExactAudit.test_parent) ... ok
+test_dependence_strict (test_r04_joint.JointTests.test_dependence_strict) ... ok
+test_envelope_not_pair_match (test_r04_joint.JointTests.test_envelope_not_pair_match) ... ok
+test_exact_minimax (test_r04_joint.JointTests.test_exact_minimax) ... ok
+test_inclusion_and_outward_monotonicity (test_r04_joint.JointTests.test_inclusion_and_outward_monotonicity) ... ok
+test_asymmetry_closed (test_robust_audit.RobustTests.test_asymmetry_closed) ... ok
+test_duplicate_observables (test_robust_audit.RobustTests.test_duplicate_observables) ... ok
+test_errors_erasures_exhaustive (test_robust_audit.RobustTests.test_errors_erasures_exhaustive) ... ok
+test_optimization_milp (test_robust_audit.RobustTests.test_optimization_milp) ... ok
+test_parent_matches_R01 (test_robust_audit.RobustTests.test_parent_matches_R01) ... ok
+test_strict_threshold_and_decoder (test_robust_audit.RobustTests.test_strict_threshold_and_decoder) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 10.245s
+
+OK

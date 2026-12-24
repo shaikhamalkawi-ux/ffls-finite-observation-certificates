@@ -1,0 +1,68 @@
+{
+  "source": "IEA PVPS T13 Module validation dataset, SUPSI Switzerland, July 2018\u2013June 2019",
+  "url": "https://pvpmc.sandia.gov/datasets/iea-pvps-task-13-module-validation-dataset/",
+  "archive_sha256": "40cafe384c991d8f81bc9f05e2bccbb4922a58635a09d1834c9e71aaa81e2f6b",
+  "archive_note": "Verified existing Drive archive. Individual source file hashes, rather than ZIP encoding, are authoritative. No fresh publisher-byte parity or source redistribution license claimed.",
+  "files": [
+    {
+      "file": "IEA_Task13_2018_07.csv",
+      "sha256": "40d84aaea31995b619dcd86fdd2a42d5ae0c35e75b53fe4bad3cd5369f858a4b",
+      "official_url": "https://pvpmc.sandia.gov/download/3976/"
+    },
+    {
+      "file": "IEA_Task13_2018_08.csv",
+      "sha256": "7d60fef02c0ee3bc79fc45a8dccadf651410a40e5c69b5c376e9f322dd2c7078",
+      "official_url": "https://pvpmc.sandia.gov/download/3978/"
+    },
+    {
+      "file": "IEA_Task13_2018_09.csv",
+      "sha256": "70a4dfb83b0683cb9798d281a3d40218919b7c9728c38c84b68248b30dd77c99",
+      "official_url": "https://pvpmc.sandia.gov/download/3980/"
+    },
+    {
+      "file": "IEA_Task13_2018_10.csv",
+      "sha256": "bfb2abb07102c21f1768b45c767a1d38b8f27ec244dceaa3174961c328de8ca2",
+      "official_url": "https://pvpmc.sandia.gov/download/3983/"
+    },
+    {
+      "file": "IEA_Task13_2018_11.csv",
+      "sha256": "b892f2c27b4cc4fdce41e49cf6773b0e07eb3680ea07faf1d0ba7e4c00ff77ea",
+      "official_url": "https://pvpmc.sandia.gov/download/4014/"
+    },
+    {
+      "file": "IEA_Task13_2018_12.csv",
+      "sha256": "ae8529c2df0fe6c1c2b6cbdc439bf8fce8c8166f39a1364d1c5fbc5795aa1ab8",
+      "official_url": "https://pvpmc.sandia.gov/download/4018/"
+    },
+    {
+      "file": "IEA_Task13_2019_01.csv",
+      "sha256": "9240ad21d8a4c529ff73889291f350feda05fa49198f59ed0ed7f420a8acbcd1",
+      "official_url": "https://pvpmc.sandia.gov/download/4022/"
+    },
+    {
+      "file": "IEA_Task13_2019_02.csv",
+      "sha256": "5d9052381abe2a4ef5dc1a7719037dd0c4580477a6ae3c5fd662e53aa16dc896",
+      "official_url": "https://pvpmc.sandia.gov/download/4025/"
+    },
+    {
+      "file": "IEA_Task13_2019_03.csv",
+      "sha256": "3bed31381767e2150379da41e0a178ef506e80ff9b367acf2bb48e013054e36d",
+      "official_url": "https://pvpmc.sandia.gov/download/4029/"
+    },
+    {
+      "file": "IEA_Task13_2019_04.csv",
+      "sha256": "420ffbd8b1ba5ecf2cb00b7df9de1a0c2bcb14fb1544cf5978a3dff799e01ce2",
+      "official_url": "https://pvpmc.sandia.gov/download/4033/"
+    },
+    {
+      "file": "IEA_Task13_2019_05.csv",
+      "sha256": "cf766fab6630400a52bc083d56fd438a16ae79a54cf237e5e0f87ec6ebcb4d06",
+      "official_url": "https://pvpmc.sandia.gov/download/4037/"
+    },
+    {
+      "file": "IEA_Task13_2019_06.csv",
+      "sha256": "b73de2ca0993b3faa62ae94a8961cb98ced0680cdaf27fed104711a4a1aa0f4e",
+      "official_url": "https://pvpmc.sandia.gov/download/4039/"
+    }
+  ]
+}

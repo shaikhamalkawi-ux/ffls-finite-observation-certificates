@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Cite this version for new observation-selection software and the parent article for finite-set completeness."
-title: "Exact FFLS Solvability and Resilient Observation Certificates"
+title: "Dependence-Preserving FFLS Support and Resilient Observation Certificates"
 type: software
-version: "R03"
+version: "R04"
 date-released: 2026-12-25
 repository-code: "https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates"
 url: "https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/"
@@ -30,3 +30,9 @@ references:
       - family-names: Lobato-Nostroza
         given-names: Oscar
     year: 2023
+  - type: data
+    title: "IEA PVPS Task 13 Module Validation Dataset: One Year Outdoor Data"
+    authors:
+      - name: "SUPSI PVLab and IEA PVPS Task 13"
+    url: "https://pvpmc.sandia.gov/datasets/iea-pvps-task-13-module-validation-dataset/"
+    year: 2020
