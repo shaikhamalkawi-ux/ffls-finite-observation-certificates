@@ -1,0 +1,44 @@
+range 18 finite 1 4.95893
+range 15 finite 1 3.82125
+range 16 finite 1 5.40111
+range 19 finite 1 5.60932
+range 17 finite 1 6.50007
+range 20 finite 1 4.30912
+range 22 finite 1 5.03507
+range 21 finite 1 4.80989
+range 25 finite 1 7.35582
+range 24 finite 1 6.03837
+range 27 finite 1 5.53739
+range 26 finite 1 7.19266
+p10p90 16 finite 1 4.9794
+p10p90 17 finite 1 6.10894
+range train_pool finite 1 5.28586
+p10p90 15 finite 1 4.46417
+p10p90 18 finite 1 4.1003
+p10p90 19 finite 1 5.17689
+p10p90 20 finite 1 3.85655
+range 23 continuum  10.90991
+p10p90 21 finite 1 3.8406
+p10p90 23 finite 1 4.58053
+p10p90 25 finite 1 6.15239
+p10p90 24 finite 1 4.68252
+p10p90 22 finite 1 4.1575
+p10p90 27 finite 1 4.71946
+p25p75 16 finite 1 4.27894
+p10p90 26 finite 1 5.57381
+p25p75 17 finite 1 4.69447
+p25p75 15 finite 1 3.68899
+p10p90 train_pool finite 1 4.40902
+p25p75 21 finite 1 2.95331
+p25p75 22 finite 1 3.1444
+p25p75 19 finite 1 3.49937
+p25p75 20 finite 1 3.46332
+p25p75 18 finite 1 2.99668
+p25p75 23 finite 1 3.15124
+p25p75 25 finite 1 4.90389
+p25p75 26 finite 1 2.31753
+p25p75 train_pool finite 1 3.30385
+p25p75 24 finite 1 3.12764
+p25p75 27 finite 1 2.41606
+REPAIRED Counter({('p10p90', 'finite', 1): 14, ('p25p75', 'finite', 1): 14, ('range', 'finite', 1): 13, ('range', 'continuum', ''): 1})
+GROUP AUDIT 175 BLOCK PREDICTIONS 144

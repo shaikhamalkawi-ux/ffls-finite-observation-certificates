@@ -1,0 +1,5 @@
+Independent LP original branches infeasible: 378
+Exact independently recomputed repaired witnesses including canonical: 170 continuum midpoints: 2
+Analytical tightness Counter({('unconstrained', 1): 42, ('spread_floor', 1): 42})
+Physical gate Counter({('unconstrained', 0): 26, ('spread_floor', 0): 26, ('unconstrained', 1): 16, ('spread_floor', 1): 16})
+Independent exact FM primary first day optimum: 9077493/2375531

@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "Cite this version for new observation-selection software and the parent article for finite-set completeness."
-title: "Resilient Observation Certificates for Finite Fully Fuzzy Linear Systems"
+title: "Exact FFLS Solvability and Resilient Observation Certificates"
 type: software
-version: "R02"
+version: "R03"
 date-released: 2026-12-25
 repository-code: "https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates"
 url: "https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/"
@@ -23,3 +23,10 @@ references:
       - name: "Distributed Electrical Systems Laboratory, EPFL"
     url: "https://github.com/DESL-EPFL/Level-3-EV-charging-dataset"
     year: 2025
+  - type: article
+    title: "Predictive Modeling of Photovoltaic Panel Power Production through On-Site Environmental and Electrical Measurements Using Artificial Neural Networks"
+    doi: "10.3390/metrology3040021"
+    authors:
+      - family-names: Lobato-Nostroza
+        given-names: Oscar
+    year: 2023

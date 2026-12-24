@@ -10,3 +10,4 @@ paper/
 source_evidence/
 qa/
 __pycache__/
+data/med.csv
