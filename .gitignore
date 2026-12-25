@@ -20,3 +20,6 @@ data/NREL_CharacterDataForPVModels_2014.xlsx
 results/r05_optimal_curve_private.csv
 !source_evidence/R05_SOURCE_PUBLIC.json
 PROTOCOL_R05.md
+
+data/Mendeley_eight_panels_original.zip
+!source_evidence/R06_SOURCE_PUBLIC.json

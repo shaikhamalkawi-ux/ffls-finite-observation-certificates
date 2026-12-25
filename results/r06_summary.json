@@ -1,0 +1,142 @@
+{
+  "inherited_n": 106,
+  "inherited_exact": 106,
+  "inherited_unresolved": 0,
+  "new_exact": 4,
+  "nodes": 10178,
+  "strict_upper_improved": 61,
+  "strict_lower_improved": 60,
+  "source_records": 8000000,
+  "processed_points": 1525,
+  "sweeps": 31,
+  "ambiguous_voltage_tokens": 6878409,
+  "unparsed_current": 14246,
+  "selected_exclusions": 0,
+  "aged_max_raw_report_difference_W": 0.01870656803961701,
+  "processed_max_difference_W": 0.008218447909078108,
+  "max_phase_offset_median_shift_W": 0.003946697223899953,
+  "transfer_predictions": 128,
+  "negative_predictions": 0,
+  "transfer_metrics": {
+    "reported|aged_LOMO|irradiance_OLS": {
+      "n": 7,
+      "median": 1.399259489357959,
+      "max": 1.752904222422929
+    },
+    "reported|aged_LOMO|OLS": {
+      "n": 7,
+      "median": 0.4990965761047715,
+      "max": 1.6764823920308498
+    },
+    "reported|aged_LOMO|modal": {
+      "n": 7,
+      "median": 0.3115845875208798,
+      "max": 1.7945805756203488
+    },
+    "reported|aged_LOMO|physical_minimax": {
+      "n": 7,
+      "median": 0.9490997787704322,
+      "max": 1.8770408707979884
+    },
+    "reported|mixed_LOMO|irradiance_OLS": {
+      "n": 8,
+      "median": 1.2662429491463691,
+      "max": 2.7509404420496977
+    },
+    "reported|mixed_LOMO|OLS": {
+      "n": 8,
+      "median": 0.7199922645664547,
+      "max": 1.5216186560375669
+    },
+    "reported|mixed_LOMO|modal": {
+      "n": 8,
+      "median": 0.50978545165242,
+      "max": 1.9604702787687551
+    },
+    "reported|mixed_LOMO|physical_minimax": {
+      "n": 8,
+      "median": 0.7699558877329044,
+      "max": 1.5900305267062456
+    },
+    "reported|aged_to_new|irradiance_OLS": {
+      "n": 1,
+      "median": 2.7509404420496977,
+      "max": 2.7509404420496977
+    },
+    "reported|aged_to_new|OLS": {
+      "n": 1,
+      "median": 1.4479979645382184,
+      "max": 1.4479979645382184
+    },
+    "reported|aged_to_new|modal": {
+      "n": 1,
+      "median": 1.9604702787687551,
+      "max": 1.9604702787687551
+    },
+    "reported|aged_to_new|physical_minimax": {
+      "n": 1,
+      "median": 0.2759572381752742,
+      "max": 0.2759572381752742
+    },
+    "raw_binned|aged_LOMO|irradiance_OLS": {
+      "n": 7,
+      "median": 1.3988727724992414,
+      "max": 1.7658031460418613
+    },
+    "raw_binned|aged_LOMO|OLS": {
+      "n": 7,
+      "median": 0.504209996478245,
+      "max": 1.6876622985448584
+    },
+    "raw_binned|aged_LOMO|modal": {
+      "n": 7,
+      "median": 0.31110391046750324,
+      "max": 1.8077408743951486
+    },
+    "raw_binned|aged_LOMO|physical_minimax": {
+      "n": 7,
+      "median": 0.9556948365941611,
+      "max": 1.895588876410394
+    },
+    "raw_binned|mixed_LOMO|irradiance_OLS": {
+      "n": 8,
+      "median": 1.2708212239790715,
+      "max": 2.535079600836786
+    },
+    "raw_binned|mixed_LOMO|OLS": {
+      "n": 8,
+      "median": 0.7593741406489627,
+      "max": 1.6439829851157397
+    },
+    "raw_binned|mixed_LOMO|modal": {
+      "n": 8,
+      "median": 0.5267817557412222,
+      "max": 2.164393618414706
+    },
+    "raw_binned|mixed_LOMO|physical_minimax": {
+      "n": 8,
+      "median": 0.7771985532375882,
+      "max": 1.5728778493287228
+    },
+    "raw_binned|aged_to_new|irradiance_OLS": {
+      "n": 1,
+      "median": 2.535079600836786,
+      "max": 2.535079600836786
+    },
+    "raw_binned|aged_to_new|OLS": {
+      "n": 1,
+      "median": 1.6439829851157397,
+      "max": 1.6439829851157397
+    },
+    "raw_binned|aged_to_new|modal": {
+      "n": 1,
+      "median": 2.164393618414706,
+      "max": 2.164393618414706
+    },
+    "raw_binned|aged_to_new|physical_minimax": {
+      "n": 1,
+      "median": 0.08627930162347001,
+      "max": 0.08627930162347001
+    }
+  }
+}

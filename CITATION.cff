@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Cite this release commit for exact endpoint-face software, and the parent article for earlier verified cardinality."
-title: "Exact Face Certificates for Dependence-Preserving Fuzzy Linear Systems"
+message: "Cite this release commit for exact global endpoint-repair software, and the parent article for earlier verified cardinality."
+title: "Globally Certified Endpoint Repair of Dependence-Preserving Fuzzy Linear Systems"
 type: software
-version: "R05"
+version: "R06"
 date-released: 2026-12-25
 repository-code: "https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates"
 url: "https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/"
@@ -55,3 +55,10 @@ references:
     authors:
       - name: "National Renewable Energy Laboratory"
     year: 2014
+  - type: data
+    title: "Performance of Photovoltaic Panels with Different Ages Under Outdoor Conditions"
+    doi: "10.17632/y4wjtntxr8.1"
+    authors:
+      - family-names: Herrera Dederlé
+        given-names: Maria Victoria
+    year: 2025
