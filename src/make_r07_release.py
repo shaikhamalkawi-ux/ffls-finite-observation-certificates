@@ -24,4 +24,5 @@ y=[100*float(ml[ml.model==v].module_mean_MAE.iloc[0]) for v in labels]
 axs[1].barh(range(len(y)),y,color=['#888888','#197386','#197386','#d69f45','#197386']);axs[1].set_yticks(range(len(y)),labs,fontsize=8);axs[1].invert_yaxis();axs[1].set_xlabel('Module-mean MAE (percentage points)');axs[1].set_title('(b) Held-module raw ratios');axs[1].grid(axis='x',alpha=.2)
 for ax in axs:
     ax.spines[['top','right']].set_visible(False);ax.tick_params(labelsize=8)
+(P/'figures').mkdir(parents=True, exist_ok=True)
 fig.savefig(P/'figures'/'r07_results.pdf');plt.close(fig)
