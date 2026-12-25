@@ -1,8 +1,8 @@
 cff-version: 1.2.0
-message: "Cite this version for new observation-selection software and the parent article for finite-set completeness."
-title: "Dependence-Preserving FFLS Support and Resilient Observation Certificates"
+message: "Cite this release commit for exact endpoint-face software, and the parent article for earlier verified cardinality."
+title: "Exact Face Certificates for Dependence-Preserving Fuzzy Linear Systems"
 type: software
-version: "R04"
+version: "R05"
 date-released: 2026-12-25
 repository-code: "https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates"
 url: "https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/"
@@ -36,3 +36,22 @@ references:
       - name: "SUPSI PVLab and IEA PVPS Task 13"
     url: "https://pvpmc.sandia.gov/datasets/iea-pvps-task-13-module-validation-dataset/"
     year: 2020
+  - type: data
+    title: "Photovoltaic module current–voltage curve data from OptimalPV project"
+    doi: "10.5281/zenodo.20472706"
+    authors:
+      - family-names: Lappalainen
+        given-names: Kari
+      - family-names: Kalliojärvi
+        given-names: Heidi
+      - family-names: Talvi
+        given-names: Micke
+      - family-names: Piliougine
+        given-names: Michel
+    year: 2026
+  - type: report
+    title: "User's Manual for Data for Validating Models for PV Module Performance"
+    doi: "10.2172/1130632"
+    authors:
+      - name: "National Renewable Energy Laboratory"
+    year: 2014

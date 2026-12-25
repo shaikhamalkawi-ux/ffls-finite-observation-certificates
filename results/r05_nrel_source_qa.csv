@@ -1,0 +1,23 @@
+module,technology,eligible_nodes,distinct_nominal_nodes,reference_stc_W,admitted,reason
+xSi12922,Single-crystalline silicon,18,18,2076/25,1,complete common 18-node raw CFV + separate measured STC
+xSi11246,Single-crystalline silicon,18,18,7753/100,1,complete common 18-node raw CFV + separate measured STC
+mSi460A8,Multi-crystalline silicon,18,18,7977/100,1,complete common 18-node raw CFV + separate measured STC
+mSi460BB,Multi-crystalline silicon,18,18,7961/100,1,complete common 18-node raw CFV + separate measured STC
+mSi0166,Multi-crystalline silicon,18,18,1152/25,1,complete common 18-node raw CFV + separate measured STC
+mSi0188,Multi-crystalline silicon,18,18,229/5,1,complete common 18-node raw CFV + separate measured STC
+mSi0247,Multi-crystalline silicon,18,18,4519/100,1,complete common 18-node raw CFV + separate measured STC
+mSi0251,Multi-crystalline silicon,18,18,2241/50,1,complete common 18-node raw CFV + separate measured STC
+CdTe75638,Cadmium telluride,18,18,1273/20,1,complete common 18-node raw CFV + separate measured STC
+CdTe75669,Cadmium telluride,18,18,6543/100,1,complete common 18-node raw CFV + separate measured STC
+CIGS39017,Copper indium gallium selenide,18,18,1417/10,1,complete common 18-node raw CFV + separate measured STC
+CIGS39013,Copper indium gallium selenide,18,18,1267/10,1,complete common 18-node raw CFV + separate measured STC
+CIGS8-001,Copper indium gallium selenide,18,18,1709/25,1,complete common 18-node raw CFV + separate measured STC
+CIGS1-001,Copper indium gallium selenide,18,18,1922/25,1,complete common 18-node raw CFV + separate measured STC
+HIT05667,Amorphous silicon/crystalline silicon (HIT),18,18,212,1,complete common 18-node raw CFV + separate measured STC
+HIT05662,Amorphous silicon/crystalline silicon (HIT),18,18,217,1,complete common 18-node raw CFV + separate measured STC
+aSiMicro03036,Amorphous silicon/microcrystalline silicon,0,0,509/5,0,incomplete grid or reference
+aSiMicro03038,Amorphous silicon/microcrystalline silicon,0,0,1071/10,0,incomplete grid or reference
+aSiTandem72-46,Amorphous silicon tandem junction,18,18,3771/100,1,complete common 18-node raw CFV + separate measured STC
+aSiTandem90-31,Amorphous silicon tandem junction,18,18,4101/100,1,complete common 18-node raw CFV + separate measured STC
+aSiTriple28324,Amorphous silicon triple junction,18,18,3083/50,1,complete common 18-node raw CFV + separate measured STC
+aSiTriple28325,Amorphous silicon triple junction,18,18,1581/25,1,complete common 18-node raw CFV + separate measured STC

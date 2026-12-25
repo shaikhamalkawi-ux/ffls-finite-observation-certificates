@@ -1,0 +1,11 @@
+{
+  "release": "R05",
+  "parent": "10.1109/ACCESS.2026.3742651",
+  "sources": [
+    {"name":"Mexico", "doi":"10.3390/metrology3040021","local":"data/med.csv","prior_R04":true},
+    {"name":"SUPSI IEA PVPS Task 13 Switzerland", "url":"https://pvpmc.sandia.gov/datasets/iea-pvps-task-13-module-validation-dataset/","local":"data/Switzerland_Task13_2018_07_to_2019_06_VERIFIED.zip","prior_R04":true,"sha256":"40cafe384c991d8f81bc9f05e2bccbb4922a58635a09d1834c9e71aaa81e2f6b"},
+    {"name":"NREL/CFV raw characterization grid","title":"CharacterDataForPVModels 9-26-14.xlsx","manual_doi":"10.2172/1130632","manual_url":"https://www.nrel.gov/docs/fy14osti/61610.pdf","local":"data/NREL_CharacterDataForPVModels_2014.xlsx","sha256":"7bda8da9b8fe5cf0aa25c487b9f2df79ecc95a47f7bf98feeb54960a514d4e33","md5":"0e9cfd32131fdfe6048b79d811fec22d","provenance":"archived original workbook from investigator storage; manual section 4 describes lab data; original publisher bytes not retrieved independently"},
+    {"name":"OptimalPV","creators":"K. Lappalainen, H. Kalliojärvi, M. Talvi, M. Piliougine","title":"Photovoltaic module current–voltage curve data from OptimalPV project","doi":"10.5281/zenodo.20472706","url":"https://zenodo.org/records/20472706","download":"https://zenodo.org/records/20472706/files/Current-voltage%20curve%20data.zip?download=1","local":"data/OptimalPV_2026.zip","sha256":"4efc849fcdc3fc7073497cce39b3c8ce9941bd26547563d32fc50c0c7b03114a","publisher_md5":"943c775ae7cc0d3d825d3bc393ed5458","license":"CC BY 4.0","measurement_system_dois":["10.1155/2013/837310","10.1002/pip.1073"]},
+    {"name":"Performance of Photovoltaic Panels with Different Ages Under Outdoor Conditions","creator":"Maria Victoria Herrera Dederlé","doi":"10.17632/y4wjtntxr8.1","url":"https://data.mendeley.com/datasets/y4wjtntxr8/1","license":"CC BY 4.0","status":"metadata verified; original archive download failed; excluded; no raw/processed comparison"}
+  ]
+}

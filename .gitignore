@@ -14,3 +14,9 @@ data/med.csv
 
 data/Switzerland_Task13_2018_07_to_2019_06_VERIFIED.zip
 !source_evidence/R04_SWISS_SOURCE_MANIFEST.json
+
+data/OptimalPV_2026.zip
+data/NREL_CharacterDataForPVModels_2014.xlsx
+results/r05_optimal_curve_private.csv
+!source_evidence/R05_SOURCE_PUBLIC.json
+PROTOCOL_R05.md

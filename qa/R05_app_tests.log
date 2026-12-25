@@ -1,0 +1,4 @@
+Python CSV / browser exact rational checks: 38
+Exact JS/Python group comparisons: 28 ; measured case data checks: 42 systems and 36 transfer rows
+R04 app cases checked: 54 heldout 48 minimax 27
+R05 app verified: 106 measured records, 160 transfer records, every case selection and both holdout controls

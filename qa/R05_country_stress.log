@@ -1,0 +1,8 @@
+Spain Finland modal 8 1000 file median MAE 44.509312636032675 range 13.988475510415038 52.208467113752924 negative 0
+Spain Finland ols 8 1000 file median MAE 33.216053567905576 range 8.883665812554801 62.87074778643597 negative 0
+Spain Finland minimax_free 8 1000 file median MAE 64.24833822452024 range 33.349294858823356 72.97547055200361 negative 0
+Spain Finland minimax_nonnegative 8 1000 file median MAE 64.24833822452024 range 33.349294858823356 72.97547055200361 negative 0
+Finland Spain modal 4 360 file median MAE 26.70566473483482 range 4.150509491556599 95.84638368978061 negative 0
+Finland Spain ols 4 360 file median MAE 24.954315759264915 range 10.932998497197866 139.91145495776925 negative 0
+Finland Spain minimax_free 4 360 file median MAE 24.60310488655015 range 6.8096983101859765 141.512769172661 negative 0
+Finland Spain minimax_nonnegative 4 360 file median MAE 24.60310488655015 range 6.8096983101859765 141.512769172661 negative 0

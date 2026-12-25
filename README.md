@@ -1,29 +1,37 @@
-# Dependence-preserving FFLS support and observation certificates (R04)
+# Exact face certificates for dependence-preserving fuzzy linear systems (R05)
 
-**R04 — 2026-12-25.** Conference research code (draft, author list pending). Continuation of R03 and the parent paper [Verified Cardinality of Fully Fuzzy Linear Systems](https://doi.org/10.1109/ACCESS.2026.3742651). Original endpoint/min–max FFLS arithmetic remains distinct from the dependence-preserving joint-support extension. R03 methodology/results retained in README_R03.md and Git history.
+**R05 – 25 December 2026** · Research software, author list pending confirmation. [Parent FFLS article](https://doi.org/10.1109/ACCESS.2026.3742651) · [Ghassan Malkawi — Application](https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/). Prior R04 remains in README_R04.md and Git history.
 
-## What changed in R04
-- Two independent measurement campaigns: Mexico (Lobato-Nostroza et al., 2023, https://doi.org/10.3390/metrology3040021, 4,065 raw records, 1,248 selected) and SUPSI Switzerland ([IEA-PVPS Task 13 module validation dataset](https://pvpmc.sandia.gov/datasets/iea-pvps-task-13-module-validation-dataset/), 36,449 available raw records, 26,103 selected; July 2018–June 2019). No Qatar data. The Swiss archive was reused from the investigator's previous source recovery, independent of Mexico, not new measurement collection.
-- 27 calibration scopes (13 Mexico days + pooled seven-day training; 12 Switzerland months + pooled six-month training). Scope counts include overlapping pooled scopes and retrospective test-period recalibration for diagnostics; not independent trials. Mean-modal, min–mean–max triangles are distinct from R03 median models.
-- All 27 original Cartesian two-variable FFLS exactly infeasible. Two minimum-support variants per scope compare Cartesian independent coordinates with actual paired covariate rows. All 54 joint spans strictly narrower. Nonnegative-support possibility rises from 6/54 to 50/54, but is not observed solution validity. Exact lower and upper discrepancy bounds coincide for 38/54 joint variants; the other 16 are only brackets. For the crisp narrowest model 20/27 positive outward gaps certify joint exact-envelope infeasibility, and the seven zero-lower-bound cases remain unresolved. For the spread minimum 22/27 infeasible by this bound.
-- Aligned row response and shared crisp coefficient contracts: 27 exact rational primal/dual minimax certificates. The Swiss pooled radius is 406.749 W. At frozen spread, 2,701/13,617 Swiss heldout rows and 234/576 Mexican heldout rows intersect the observed point. Neither dataset establishes metrological coverage; Swiss OLS has lower descriptive row MAE.
-- Six selected Swiss records report Pm > Voc × Isc, a necessary-bound anomaly for a monotone first-quadrant I-V curve. Kept in primary results. Outcome-triggered sensitivity only removes these six, changes pooled Swiss minimax radius to 167.422 W; model discrepancy still material. No raw measurement altered.
-- Exact independent replay: 54 bound/gate cases, 81,018 row-corner checks (overlapping scopes and variants), 27 minimax primal/dual witnesses and 48 heldout output rows. 25 Python tests, 38 original scalar and 28 grouped JS comparisons, 54 R04 case data checks. See logs and PROTOCOL_R04.md; initial design was fixed before solving, physical consistency sensitivity added after primary results.
+## Scientific result
+A compact containment polytope over asymmetric additional widths allows an exact zero test using endpoint-labelled active faces. For a fixed modal vector, each zero solution lies on a simultaneous labelled face; a vertex exists iff the zero set is nonempty, and two distinct zero vertices sharing one active inequality per label imply a continuum. Otherwise the finite set consists precisely of the qualifying vertices. The original triangular arithmetic and measured paired-support extension are not interchangeable. The algorithm handles the two-coefficient fixed-modal case; no general singular-modal solver or exact positive-radius optimizer is claimed.
 
-## Sources and reproduction
-The Swiss official site lists 12 monthly CSVs, and Annex 1 of IEA-PVPS T13-20:2020 documents the outdoor campaign. source_evidence/R04_SWISS_SOURCE_MANIFEST.json identifies original month filenames, official URLs, and exact SHA-256 hashes verified for the recovered archive. Use the original months from the source or a byte-matching archival copy. Run python src/download_r04_swiss.py to check each month hash; alternatively use the --local /path/to/official-monthly-files flag. Publisher updates or different bytes are not silently accepted. The archival ZIP itself matches 40cafe384c991d8f81bc9f05e2bccbb4922a58635a09d1834c9e71aaa81e2f6b; a re-created ZIP may differ in container metadata. Raw files not publicly reposted without verified terms, and no private Drive URLs are exposed. Imported Swiss measurements are not an indoor characterization matrix, an uncertainty reference or multiple independent modules.
+- 54 inherited R04 cases (27,351 admitted Mexico/Switzerland records); 42 directed obstructions plus 12 previously unresolved now exactly obstructed by faces. New codes retain rational attainable upper and sufficient lower certificates, not unjustified optimal repair.
+- Two additional archives: NREL CFV 2014 raw characterization grid (20 modules, 360 measured grid nodes; 2 incomplete sheets excluded); OptimalPV from Zenodo (1,360 complete curves, Spain 360 and Finland 1,000; 100 singleton records excluded). All 52 new scopes are obstructed despite passing paired and Cartesian minimum-support nonnegative power gates. Full and training scopes overlap.
+- Recompute sampled MPP from V/I curves. Both zero-crossing endpoints measurable for 148 of 1,360; no product-bound violations among those 148; remaining 1,212 unassessable. Not extrapolated or calibrated. 53 repeated timestamp excess. No point-level train/test split.
+- Compare actual pairs, Cartesian marginals and 10 within-block interaction shuffles. Exact constrained nonnegative prediction minimax and independent rational certificates; held irradiance nodes and whole-module STC-normalized holdout. OLS has lower median held-module MAE than minimax (1.32 vs 1.71 W). A separate leave-country-out absolute-W stress test, without target fitting or scaling, yields large errors (Spain-to-Finland OLS 33.22 W and minimax 64.25 W file-median MAE). Negative results retained; no predictive superiority claim.
+- Mendeley eight-panel archive (DOI 10.17632/y4wjtntxr8.1) was located but inaccessible; absent RawData/ProcessedData comparison, no claims from it. No Qatar data. Source names, hashes and processing rules in public source manifest.
+- Original mathematical model remains intentionally simple; positive-radius global optimization, general singular-modal solver, calibrated uncertainty and calibrated country-transfer validation remain open.
+
+Independent replay: 106 all-row upper witnesses, 55 directed and 51 rational LP-dual face obstructions (433 supporting dual witnesses); 79 physical minimax certificates over 42,469 row uses. The six Swiss anomalies remain in primary data; the separate screen is explicitly exploratory.
+
+## Reproduce
+Original third-party files must be obtained independently under provider terms. See `source_evidence/R05_SOURCE_PUBLIC.json` and prior R04 source manifest. Verify hashes. No raw records or private per-curve derivative are posted. Public code and machine-readable aggregate case records are CC0 for original contributions only; source terms preserved.
 
     python -m pip install -r requirements.txt
     python src/download_pv.py
     python src/download_r04_swiss.py
-    python src/r04_joint_support.py
-    python src/r04_metrology_sensitivity.py
-    python src/check_r04_joint.py
-    python src/make_r04_app_data.py
-    python src/make_r04_figures.py
+    python src/check_r05_sources.py
+    python src/r05_run_faces.py
+    python src/r05_external.py
+    python src/r05_r04_comparisons.py
+    python src/check_r05.py
+    python src/check_r05_physical.py
+    python src/r05_country_stress.py
+    python src/make_r05_release_data.py
     python -m unittest discover -s tests -v
     node tests/test_app.js
     node tests/test_app_r03.js
     node tests/test_r04_app.js
+    node tests/test_r05_app.js
 
-Prior R01/R02/R03 reproduction instructions: README_R03.md, README_R02.md and protocols. Code and derived summaries: CC0 for original code only; third-party source rights retained. Source data, sensor uncertainty, physical truth and prospective prediction are separate. Online application is a research tool using offline exact measured case results, not an online FFLS solver for arbitrary PV data. Visit https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/ .
+The last generator writes paper tables and figures; the private publication package contains those LaTeX sources and PDF. Public app and data are offline exact case displays, not an online generic solver. Original R04 source replay can be repeated with `python src/check_r04_joint.py`. See `results/r05_summary.json`, `results/r05_case_library.json`, and `PROTOCOL_R05_PUBLIC.md`. Use release commit for immutable citation; cite data providers and distinguish the parent result from R05.

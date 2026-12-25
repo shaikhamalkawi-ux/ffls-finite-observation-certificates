@@ -1,0 +1,107 @@
+Mexico 15 crisp obstructed_directed {'direct_all_row_upper_witness': 1, 'directed_confirmed': 1}
+Mexico 15 spread obstructed_directed {'direct_all_row_upper_witness': 2, 'directed_confirmed': 2}
+Mexico 16 crisp obstructed_directed {'direct_all_row_upper_witness': 3, 'directed_confirmed': 3}
+Mexico 16 spread obstructed_directed {'direct_all_row_upper_witness': 4, 'directed_confirmed': 4}
+Mexico 17 crisp obstructed_directed {'direct_all_row_upper_witness': 5, 'directed_confirmed': 5}
+Mexico 17 spread obstructed_directed {'direct_all_row_upper_witness': 6, 'directed_confirmed': 6}
+Mexico 18 crisp obstructed_directed {'direct_all_row_upper_witness': 7, 'directed_confirmed': 7}
+Mexico 18 spread obstructed_directed {'direct_all_row_upper_witness': 8, 'directed_confirmed': 8}
+Mexico 19 crisp obstructed_directed {'direct_all_row_upper_witness': 9, 'directed_confirmed': 9}
+Mexico 19 spread obstructed_directed {'direct_all_row_upper_witness': 10, 'directed_confirmed': 10}
+Mexico 20 crisp obstructed_directed {'direct_all_row_upper_witness': 11, 'directed_confirmed': 11}
+Mexico 20 spread obstructed_directed {'direct_all_row_upper_witness': 12, 'directed_confirmed': 12}
+Mexico 21 crisp obstructed_directed {'direct_all_row_upper_witness': 13, 'directed_confirmed': 13}
+Mexico 21 spread obstructed_directed {'direct_all_row_upper_witness': 14, 'directed_confirmed': 14}
+Mexico 22 crisp obstructed_directed {'direct_all_row_upper_witness': 15, 'directed_confirmed': 15}
+Mexico 22 spread obstructed_directed {'direct_all_row_upper_witness': 16, 'directed_confirmed': 16}
+Mexico 23 crisp obstructed_directed {'direct_all_row_upper_witness': 17, 'directed_confirmed': 17}
+Mexico 23 spread obstructed_directed {'direct_all_row_upper_witness': 18, 'directed_confirmed': 18}
+Mexico 24 crisp obstructed_directed {'direct_all_row_upper_witness': 19, 'directed_confirmed': 19}
+Mexico 24 spread obstructed_directed {'direct_all_row_upper_witness': 20, 'directed_confirmed': 20}
+Mexico 25 crisp obstructed_directed {'direct_all_row_upper_witness': 21, 'directed_confirmed': 21}
+Mexico 25 spread obstructed_directed {'direct_all_row_upper_witness': 22, 'directed_confirmed': 22}
+Mexico 26 crisp obstructed_directed {'direct_all_row_upper_witness': 23, 'directed_confirmed': 23}
+Mexico 26 spread obstructed_directed {'direct_all_row_upper_witness': 24, 'directed_confirmed': 24}
+Mexico 27 crisp obstructed_directed {'direct_all_row_upper_witness': 25, 'directed_confirmed': 25}
+Mexico 27 spread obstructed_directed {'direct_all_row_upper_witness': 26, 'directed_confirmed': 26}
+Mexico train_pool crisp obstructed_directed {'direct_all_row_upper_witness': 27, 'directed_confirmed': 27}
+Mexico train_pool spread obstructed_directed {'direct_all_row_upper_witness': 28, 'directed_confirmed': 28}
+Switzerland 2018-07 crisp obstructed_faces {'direct_all_row_upper_witness': 29, 'directed_confirmed': 28, 'independent_dual_scope': 1, 'dual_row_witnesses': 12}
+Switzerland 2018-07 spread obstructed_faces {'direct_all_row_upper_witness': 30, 'directed_confirmed': 28, 'independent_dual_scope': 2, 'dual_row_witnesses': 24}
+Switzerland 2018-08 crisp obstructed_faces {'direct_all_row_upper_witness': 31, 'directed_confirmed': 28, 'independent_dual_scope': 3, 'dual_row_witnesses': 40}
+Switzerland 2018-08 spread obstructed_directed {'direct_all_row_upper_witness': 32, 'directed_confirmed': 29, 'independent_dual_scope': 3, 'dual_row_witnesses': 40}
+Switzerland 2018-09 crisp obstructed_faces {'direct_all_row_upper_witness': 33, 'directed_confirmed': 29, 'independent_dual_scope': 4, 'dual_row_witnesses': 51}
+Switzerland 2018-09 spread obstructed_faces {'direct_all_row_upper_witness': 34, 'directed_confirmed': 29, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2018-10 crisp obstructed_directed {'direct_all_row_upper_witness': 35, 'directed_confirmed': 30, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2018-10 spread obstructed_directed {'direct_all_row_upper_witness': 36, 'directed_confirmed': 31, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2018-11 crisp obstructed_directed {'direct_all_row_upper_witness': 37, 'directed_confirmed': 32, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2018-11 spread obstructed_directed {'direct_all_row_upper_witness': 38, 'directed_confirmed': 33, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2018-12 crisp obstructed_directed {'direct_all_row_upper_witness': 39, 'directed_confirmed': 34, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2018-12 spread obstructed_directed {'direct_all_row_upper_witness': 40, 'directed_confirmed': 35, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2019-01 crisp obstructed_directed {'direct_all_row_upper_witness': 41, 'directed_confirmed': 36, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2019-01 spread obstructed_directed {'direct_all_row_upper_witness': 42, 'directed_confirmed': 37, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2019-02 crisp obstructed_directed {'direct_all_row_upper_witness': 43, 'directed_confirmed': 38, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2019-02 spread obstructed_directed {'direct_all_row_upper_witness': 44, 'directed_confirmed': 39, 'independent_dual_scope': 5, 'dual_row_witnesses': 62}
+Switzerland 2019-03 crisp obstructed_faces {'direct_all_row_upper_witness': 45, 'directed_confirmed': 39, 'independent_dual_scope': 6, 'dual_row_witnesses': 77}
+Switzerland 2019-03 spread obstructed_faces {'direct_all_row_upper_witness': 46, 'directed_confirmed': 39, 'independent_dual_scope': 7, 'dual_row_witnesses': 92}
+Switzerland 2019-04 crisp obstructed_faces {'direct_all_row_upper_witness': 47, 'directed_confirmed': 39, 'independent_dual_scope': 8, 'dual_row_witnesses': 110}
+Switzerland 2019-04 spread obstructed_faces {'direct_all_row_upper_witness': 48, 'directed_confirmed': 39, 'independent_dual_scope': 9, 'dual_row_witnesses': 128}
+Switzerland 2019-05 crisp obstructed_directed {'direct_all_row_upper_witness': 49, 'directed_confirmed': 40, 'independent_dual_scope': 9, 'dual_row_witnesses': 128}
+Switzerland 2019-05 spread obstructed_directed {'direct_all_row_upper_witness': 50, 'directed_confirmed': 41, 'independent_dual_scope': 9, 'dual_row_witnesses': 128}
+Switzerland 2019-06 crisp obstructed_faces {'direct_all_row_upper_witness': 51, 'directed_confirmed': 41, 'independent_dual_scope': 10, 'dual_row_witnesses': 143}
+Switzerland 2019-06 spread obstructed_directed {'direct_all_row_upper_witness': 52, 'directed_confirmed': 42, 'independent_dual_scope': 10, 'dual_row_witnesses': 143}
+Switzerland train_pool crisp obstructed_faces {'direct_all_row_upper_witness': 53, 'directed_confirmed': 42, 'independent_dual_scope': 11, 'dual_row_witnesses': 159}
+Switzerland train_pool spread obstructed_faces {'direct_all_row_upper_witness': 54, 'directed_confirmed': 42, 'independent_dual_scope': 12, 'dual_row_witnesses': 175}
+NREL xSi12922 train obstructed_directed {'direct_all_row_upper_witness': 55, 'directed_confirmed': 43, 'independent_dual_scope': 12, 'dual_row_witnesses': 175}
+NREL xSi12922 full_diagnostic obstructed_directed {'direct_all_row_upper_witness': 56, 'directed_confirmed': 44, 'independent_dual_scope': 12, 'dual_row_witnesses': 175}
+NREL xSi11246 train obstructed_directed {'direct_all_row_upper_witness': 57, 'directed_confirmed': 45, 'independent_dual_scope': 12, 'dual_row_witnesses': 175}
+NREL xSi11246 full_diagnostic obstructed_directed {'direct_all_row_upper_witness': 58, 'directed_confirmed': 46, 'independent_dual_scope': 12, 'dual_row_witnesses': 175}
+NREL mSi460A8 train obstructed_faces {'direct_all_row_upper_witness': 59, 'directed_confirmed': 46, 'independent_dual_scope': 13, 'dual_row_witnesses': 182}
+NREL mSi460A8 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 60, 'directed_confirmed': 46, 'independent_dual_scope': 14, 'dual_row_witnesses': 187}
+NREL mSi460BB train obstructed_faces {'direct_all_row_upper_witness': 61, 'directed_confirmed': 46, 'independent_dual_scope': 15, 'dual_row_witnesses': 193}
+NREL mSi460BB full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 62, 'directed_confirmed': 46, 'independent_dual_scope': 16, 'dual_row_witnesses': 198}
+NREL mSi0166 train obstructed_faces {'direct_all_row_upper_witness': 63, 'directed_confirmed': 46, 'independent_dual_scope': 17, 'dual_row_witnesses': 202}
+NREL mSi0166 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 64, 'directed_confirmed': 46, 'independent_dual_scope': 18, 'dual_row_witnesses': 207}
+NREL mSi0188 train obstructed_faces {'direct_all_row_upper_witness': 65, 'directed_confirmed': 46, 'independent_dual_scope': 19, 'dual_row_witnesses': 214}
+NREL mSi0188 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 66, 'directed_confirmed': 46, 'independent_dual_scope': 20, 'dual_row_witnesses': 223}
+NREL mSi0247 train obstructed_faces {'direct_all_row_upper_witness': 67, 'directed_confirmed': 46, 'independent_dual_scope': 21, 'dual_row_witnesses': 229}
+NREL mSi0247 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 68, 'directed_confirmed': 46, 'independent_dual_scope': 22, 'dual_row_witnesses': 235}
+NREL mSi0251 train obstructed_faces {'direct_all_row_upper_witness': 69, 'directed_confirmed': 46, 'independent_dual_scope': 23, 'dual_row_witnesses': 240}
+NREL mSi0251 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 70, 'directed_confirmed': 46, 'independent_dual_scope': 24, 'dual_row_witnesses': 246}
+NREL CdTe75638 train obstructed_faces {'direct_all_row_upper_witness': 71, 'directed_confirmed': 46, 'independent_dual_scope': 25, 'dual_row_witnesses': 253}
+NREL CdTe75638 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 72, 'directed_confirmed': 46, 'independent_dual_scope': 26, 'dual_row_witnesses': 262}
+NREL CdTe75669 train obstructed_faces {'direct_all_row_upper_witness': 73, 'directed_confirmed': 46, 'independent_dual_scope': 27, 'dual_row_witnesses': 269}
+NREL CdTe75669 full_diagnostic obstructed_directed {'direct_all_row_upper_witness': 74, 'directed_confirmed': 47, 'independent_dual_scope': 27, 'dual_row_witnesses': 269}
+NREL CIGS39017 train obstructed_faces {'direct_all_row_upper_witness': 75, 'directed_confirmed': 47, 'independent_dual_scope': 28, 'dual_row_witnesses': 273}
+NREL CIGS39017 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 76, 'directed_confirmed': 47, 'independent_dual_scope': 29, 'dual_row_witnesses': 277}
+NREL CIGS39013 train obstructed_faces {'direct_all_row_upper_witness': 77, 'directed_confirmed': 47, 'independent_dual_scope': 30, 'dual_row_witnesses': 284}
+NREL CIGS39013 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 78, 'directed_confirmed': 47, 'independent_dual_scope': 31, 'dual_row_witnesses': 289}
+NREL CIGS8-001 train obstructed_faces {'direct_all_row_upper_witness': 79, 'directed_confirmed': 47, 'independent_dual_scope': 32, 'dual_row_witnesses': 294}
+NREL CIGS8-001 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 80, 'directed_confirmed': 47, 'independent_dual_scope': 33, 'dual_row_witnesses': 299}
+NREL CIGS1-001 train obstructed_faces {'direct_all_row_upper_witness': 81, 'directed_confirmed': 47, 'independent_dual_scope': 34, 'dual_row_witnesses': 306}
+NREL CIGS1-001 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 82, 'directed_confirmed': 47, 'independent_dual_scope': 35, 'dual_row_witnesses': 311}
+NREL HIT05667 train obstructed_faces {'direct_all_row_upper_witness': 83, 'directed_confirmed': 47, 'independent_dual_scope': 36, 'dual_row_witnesses': 317}
+NREL HIT05667 full_diagnostic obstructed_directed {'direct_all_row_upper_witness': 84, 'directed_confirmed': 48, 'independent_dual_scope': 36, 'dual_row_witnesses': 317}
+NREL HIT05662 train obstructed_faces {'direct_all_row_upper_witness': 85, 'directed_confirmed': 48, 'independent_dual_scope': 37, 'dual_row_witnesses': 322}
+NREL HIT05662 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 86, 'directed_confirmed': 48, 'independent_dual_scope': 38, 'dual_row_witnesses': 327}
+NREL aSiTandem72-46 train obstructed_faces {'direct_all_row_upper_witness': 87, 'directed_confirmed': 48, 'independent_dual_scope': 39, 'dual_row_witnesses': 334}
+NREL aSiTandem72-46 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 88, 'directed_confirmed': 48, 'independent_dual_scope': 40, 'dual_row_witnesses': 342}
+NREL aSiTandem90-31 train obstructed_faces {'direct_all_row_upper_witness': 89, 'directed_confirmed': 48, 'independent_dual_scope': 41, 'dual_row_witnesses': 349}
+NREL aSiTandem90-31 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 90, 'directed_confirmed': 48, 'independent_dual_scope': 42, 'dual_row_witnesses': 357}
+NREL aSiTriple28324 train obstructed_faces {'direct_all_row_upper_witness': 91, 'directed_confirmed': 48, 'independent_dual_scope': 43, 'dual_row_witnesses': 363}
+NREL aSiTriple28324 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 92, 'directed_confirmed': 48, 'independent_dual_scope': 44, 'dual_row_witnesses': 369}
+NREL aSiTriple28325 train obstructed_faces {'direct_all_row_upper_witness': 93, 'directed_confirmed': 48, 'independent_dual_scope': 45, 'dual_row_witnesses': 376}
+NREL aSiTriple28325 full_diagnostic obstructed_faces {'direct_all_row_upper_witness': 94, 'directed_confirmed': 48, 'independent_dual_scope': 46, 'dual_row_witnesses': 384}
+OptimalPV-Spain ISOFOTON_I-53_2017-06-29_90curves.mat crisp obstructed_directed {'direct_all_row_upper_witness': 95, 'directed_confirmed': 49, 'independent_dual_scope': 46, 'dual_row_witnesses': 384}
+OptimalPV-Spain ISOFOTON_ISF-145_2014-06-11_20curves.mat crisp obstructed_directed {'direct_all_row_upper_witness': 96, 'directed_confirmed': 50, 'independent_dual_scope': 46, 'dual_row_witnesses': 384}
+OptimalPV-Spain ISOFOTON_ISF-145_2014-06-14_150curves.mat crisp obstructed_faces {'direct_all_row_upper_witness': 97, 'directed_confirmed': 50, 'independent_dual_scope': 47, 'dual_row_witnesses': 395}
+OptimalPV-Spain KYOCERA_KD140GH-2PU_2015-02-06_100curves.mat crisp obstructed_directed {'direct_all_row_upper_witness': 98, 'directed_confirmed': 51, 'independent_dual_scope': 47, 'dual_row_witnesses': 395}
+OptimalPV-Finland NAPS_NP190GK_2023-08-09_100curves_022Ohm.mat crisp obstructed_directed {'direct_all_row_upper_witness': 99, 'directed_confirmed': 52, 'independent_dual_scope': 47, 'dual_row_witnesses': 395}
+OptimalPV-Finland NAPS_NP190GK_2023-08-10_100curves_022Ohm.mat crisp obstructed_faces {'direct_all_row_upper_witness': 100, 'directed_confirmed': 52, 'independent_dual_scope': 48, 'dual_row_witnesses': 405}
+OptimalPV-Finland NAPS_NP190GK_2023-08-14_100curves_047Ohm.mat crisp obstructed_directed {'direct_all_row_upper_witness': 101, 'directed_confirmed': 53, 'independent_dual_scope': 48, 'dual_row_witnesses': 405}
+OptimalPV-Finland NAPS_NP190GK_2023-08-16_100curves_069Ohm.mat crisp obstructed_directed {'direct_all_row_upper_witness': 102, 'directed_confirmed': 54, 'independent_dual_scope': 48, 'dual_row_witnesses': 405}
+OptimalPV-Finland NAPS_NP190GK_2023-08-26_100curves.mat crisp obstructed_faces {'direct_all_row_upper_witness': 103, 'directed_confirmed': 54, 'independent_dual_scope': 49, 'dual_row_witnesses': 414}
+OptimalPV-Finland NAPS_NP190GK_2023-08-26_100curves_2.mat crisp obstructed_faces {'direct_all_row_upper_witness': 104, 'directed_confirmed': 54, 'independent_dual_scope': 50, 'dual_row_witnesses': 424}
+OptimalPV-Finland NAPS_NP190GK_2023-08-26_100curves_3.mat crisp obstructed_faces {'direct_all_row_upper_witness': 105, 'directed_confirmed': 54, 'independent_dual_scope': 51, 'dual_row_witnesses': 433}
+OptimalPV-Finland NAPS_NP190GK_2023-08-26_300curves.mat crisp obstructed_directed {'direct_all_row_upper_witness': 106, 'directed_confirmed': 55, 'independent_dual_scope': 51, 'dual_row_witnesses': 433}
+INDEPENDENT_FINAL {'direct_all_row_upper_witness': 106, 'directed_confirmed': 55, 'independent_dual_scope': 51, 'dual_row_witnesses': 433}
