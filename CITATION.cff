@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "Cite this release commit for exact global endpoint-repair software, and the parent article for earlier verified cardinality."
 title: "Globally Certified Endpoint Repair of Dependence-Preserving Fuzzy Linear Systems"
 type: software
-version: "R06"
-date-released: 2026-12-25
+version: "R07"
+date-released: 2026-12-26
 repository-code: "https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates"
 url: "https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/"
 authors:
@@ -62,3 +62,11 @@ references:
       - family-names: Herrera Dederlé
         given-names: Maria Victoria
     year: 2025
+  - type: data
+    title: "Photovoltaic Module Current-Voltage and Electroluminescence Image Data (PV-IV-EL)"
+    authors:
+      - family-names: Byford
+        given-names: Brandon
+    doi: "10.11578/3818365"
+    url: "https://data.openei.org/submissions/8378"
+    year: 2015

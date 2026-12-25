@@ -1,23 +1,26 @@
-# Globally certified endpoint repair of dependence-preserving fuzzy linear systems (R06)
+# Exact endpoint-repair certificates for dependence-preserving FFLS (R07)
 
-**R06 — 25 December 2026.** Research software, author list pending. [Parent IEEE Access article](https://doi.org/10.1109/ACCESS.2026.3742651) · [Ghassan Malkawi — Application](https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/). R05 is preserved in README_R05.md and Git history.
+Research software release under Shaikha Malkawi's GitHub account. Parent article: [Verified Cardinality of Fully Fuzzy Linear Systems](https://doi.org/10.1109/ACCESS.2026.3742651). [Research app](https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/).
 
-## Results
-- 106 inherited and four new scopes: 110 globally certified positive endpoint radii; 10,178 rational LP nodes. Independent proof-tree replay verified every node and direct all-row corners for all 110 cases. 60 inherited lower bounds and 61 attainable upper bounds strictly improved.
-- Eight independent module records, 8 million raw records, 1,525 processed curve samples and 31 technical sweeps. Mendeley Data DOI 10.17632/y4wjtntxr8.1 (CC BY 4.0, M. V. Herrera Dederlé). Aged-voltage reconstruction is heuristic; 14,246 uncertain current tokens are excluded, outside selected windows. The new module's raw bin-median differs from reported MPP by 0.224 W.
-- Four exact new radii (aged reported/raw 0.1773/0.1817 W; mixed reported/raw 1.0915/1.2051 W). 32 frozen fits, 128 held-module predictions. Modal has best median aged and mixed LOMO errors; prediction superiority is not established.
-- No causal aging inference, metrological calibration, arbitrary-dimensional performance, singular-modal global optimization, or claim of accepted publication.
+## R07 | independent Sandia PV-IV-EL evidence
+- 613 current + 438 reference traces, 4,195,783 technical points; 474 later curves / 322 physical modules eligible for retrospective prediction.
+- 48/48 primary fixed-modal global endpoint radii exact and positive; 288 rational certified branch nodes. 24 exact endpoint-stability comparisons and 20 permutation controls.
+- Full raw/reference-scaled repair: paired 3.586687 W, Cartesian 5.570342 W; all twelve corresponding comparisons lower under pairing. Ratio repair unchanged under support choice.
+- Post-audit reference sensitivity: all eight exact (60 nodes); ratio optima become zero, W repair rises to 18.704545 (paired) or 20.257098 (Cartesian). Not a correction or measurement truth claim.
+- 52 physical minimax exact fits; 9,480 held-out prediction records; no uniform superiority over OLS/NNLS/no-change. Five module-hash and 21 family holdouts.
+- 110 archived R06 primary cases retained, not rerun, yielding 158 cumulative primary scenarios. Eight sensitivity cases are additional, overlapping scenarios and not independent samples.
 
-## Reproduce
-Install requirements.txt. Obtain source archives independently from their cited providers and check hashes in source_evidence/R05_SOURCE_PUBLIC.json, R04_SWISS_SOURCE_MANIFEST.json, R06_SOURCE_PUBLIC.json. The original raw archives are not redistributed. Place them in data/ as indicated. Run:
-    python src/r06_mendeley.py
-    python src/check_r06_source.py
-    python src/r06_global.py new
-    python src/r06_global.py inherited
-    python src/r06_resume.py
-    python src/r06_transfer.py
-    python src/check_r06.py
-    python -m unittest discover -s tests -p 'test_*.py'
-    node tests/test_r06_app.js
-    python src/make_r06_release.py
-The inherited run has 1,500-node/45-s caps per scope, then resumes up to 14,000 nodes/180 s per unresolved scope. Runtime differs by machine; never label incomplete trees as exact. The saved complete rational certificates are independently checkable using the persisted families without raw files via verify_tree in src/r06_global.py; check_r06.py additionally reconstructs source families and all-row corner witnesses. The proof-tree archives are derived hull constraints and rational proof data, not distributed raw curve records. Repository application presents recorded certificates offline; it is not a generic online optimizer. Original rights retained; CC0 applies to original code only. Source, methods and limitations are in PROTOCOL_R06_PUBLIC.md.
+## Reproduce new R07 experiments only
+Install requirements, download the four unchanged electrical inputs from [Sandia OEDI PV-IV-EL](https://data.openei.org/submissions/8378), DOI 10.11578/3818365 (CC BY 4.0; Byford et al.). Place AnonDB.csv, AnonDB_descriptions.xlsx, IV.zip and RefIV.zip in data/. Source hashes: source_evidence/R07_SOURCE_PUBLIC.json. No EL imagery needed.
+
+    python -m pip install -r requirements.txt
+    python src/r07_sandia.py
+    python src/r07_ffls.py
+    python src/r07_reference_sensitivity.py
+    python src/check_r07.py
+    python src/check_r07_sensitivity.py
+    python src/check_r07_fits.py
+    python src/make_r07_release.py
+    node tests/test_r07_app.js
+
+The separate checkers validate the exact result, rather than accepting optimizer status. Public aggregate data: results/r07_public_summary.json. Exact logs, raw inputs, machine proof trees and row-level ledgers are in the private research package; reproduce them from public sources with provided scripts. Source rights remain with the source providers. Original software CC0. R07 protocol includes the post-audit sensitivity separately. No Qatar data included. Fixed-mode finite support result; no free/singular-modal, calibrated uncertainty or universal prediction claim.

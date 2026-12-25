@@ -23,3 +23,18 @@ PROTOCOL_R05.md
 
 data/Mendeley_eight_panels_original.zip
 !source_evidence/R06_SOURCE_PUBLIC.json
+
+# R07 raw and row-level evidence stays in private bundle
+data/AnonDB.csv
+data/AnonDB_descriptions.xlsx
+data/IV.zip
+data/RefIV.zip
+results/r07_sandia_private_*.csv
+results/r07_proof_trees.json.gz
+results/r07_reference_sensitivity_proofs.json.gz
+results/r07_physical_fit_certificates.json
+results/r07_exact_cases.csv
+results/r07_stability.csv
+results/r07_fit_status.csv
+results/r07_sandia_qa.json
+!source_evidence/R07_SOURCE_PUBLIC.json

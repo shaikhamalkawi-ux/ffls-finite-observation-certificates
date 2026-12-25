@@ -1,0 +1,14 @@
+{
+  "dataset": "Sandia PV-IV-EL",
+  "doi": "10.11578/3818365",
+  "url": "https://data.openei.org/submissions/8378",
+  "license": "CC BY 4.0",
+  "provider": "Sandia National Laboratories / OEDI; Byford et al.",
+  "sha256": {
+    "AnonDB.csv": "8fe450440d989f9aa469f0fc206c76b13021a93dbb6071ddc3a1967fd083440e",
+    "AnonDB_descriptions.xlsx": "5e6597a3b34417a409fa2108d4b4391685937959111612db0eefb8963619573a",
+    "IV.zip": "8635883ce49c51d015bdbf315c1408fda39d12d55a671d1ddc8b21284334edd7",
+    "RefIV.zip": "ab4376f7d04b5accde42e194253592a1abe6831d153f96377808c08b92b27ce4"
+  },
+  "note": "Electrical inputs only. No raw source archives are published in this GitHub release."
+}
