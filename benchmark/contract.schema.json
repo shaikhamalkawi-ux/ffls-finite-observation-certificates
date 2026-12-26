@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "FFLS fixed-modal finite-support endpoint contract (v1)",
+  "type": "object",
+  "required": ["mode", "halfwidth", "groups"],
+  "properties": {
+    "id": {"type": "string"},
+    "domain": {"type": "string"},
+    "description": {"type": "string"},
+    "unit": {"type": "string"},
+    "mode": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/rational"}},
+    "halfwidth": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/rational"}},
+    "groups": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["support", "target"], "properties": {
+      "label": {"type": "string"},
+      "support": {"type": "array", "minItems": 1, "items": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/rational"}}},
+      "target": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"$ref": "#/$defs/rational"}}
+    }}}
+  },
+  "$defs": {"rational": {"type": "string", "pattern": "^[+-]?[0-9]+([.][0-9]+|/[1-9][0-9]*)?$"}},
+  "description": "Use rational strings; support vector dimension equals mode dimension; halfwidth >= 0; target lower <= upper. Units must be coherent across all groups."
+}
