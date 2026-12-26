@@ -1,0 +1,74 @@
+{
+  "format": "base64 chunks of original gzip, concatenate decoded bytes in order",
+  "dataset": "Sandia PV-IV-EL",
+  "doi": "10.11578/3818365",
+  "source_license": "CC BY",
+  "files": [
+    {
+      "name": "r07_proof_trees.json.gz",
+      "sha256": "2ad9b8df4f9fa0de3a42ea3edd95451abdef704403202f6aca217328e8974ce1",
+      "bytes": 753128,
+      "records": 48,
+      "chunks": [
+        {
+          "path": "r07_proof_trees.00.b64",
+          "sha256": "8af7a803df110456315d183cdd7e17a4c47a27ae5617d9ec95b936cad8f116d2",
+          "bytes": 98304
+        },
+        {
+          "path": "r07_proof_trees.01.b64",
+          "sha256": "fd75225d8bc66bd93c14d5213eb4b25c8546648a87913c95209c3a2e5c84237f",
+          "bytes": 98304
+        },
+        {
+          "path": "r07_proof_trees.02.b64",
+          "sha256": "677d8e2e30f219b793c78508a4e3a46dee8d146e3a91ffd1df29a8d916f9e563",
+          "bytes": 98304
+        },
+        {
+          "path": "r07_proof_trees.03.b64",
+          "sha256": "6a2e40b4a9eb4138f33f135ccbf00cd9e42071a2eaa7ce41757ccc6f1173a751",
+          "bytes": 98304
+        },
+        {
+          "path": "r07_proof_trees.04.b64",
+          "sha256": "cba2a325599392bf96effe0e4e8de1928a9f67058c34867854d7599d2e55b5b5",
+          "bytes": 98304
+        },
+        {
+          "path": "r07_proof_trees.05.b64",
+          "sha256": "97c2902e2591ccfa47e9a27a8cca3170f997c942b582332e7ec1906680f0b1c2",
+          "bytes": 98304
+        },
+        {
+          "path": "r07_proof_trees.06.b64",
+          "sha256": "2a2003011a374ae627c3f1f6e94d47ccbdba8cf1a46687a5bace59bb993edb0f",
+          "bytes": 98304
+        },
+        {
+          "path": "r07_proof_trees.07.b64",
+          "sha256": "fa9c35ea18d96be525b1d3f59643f6a0cdf6ac4ba58c908557d2dbcb8f07d17b",
+          "bytes": 65000
+        }
+      ]
+    },
+    {
+      "name": "r07_reference_sensitivity_proofs.json.gz",
+      "sha256": "6001a61e74fac489bed94ca2ad7a10dfde118d7ef33c4e1139f591d82f20c5bc",
+      "bytes": 168883,
+      "records": 8,
+      "chunks": [
+        {
+          "path": "r07_reference_sensitivity_proofs.00.b64",
+          "sha256": "1e390f568e45598d933f6c280b8459bcfa4a8c506ffd269597c9b3147c58ef14",
+          "bytes": 98304
+        },
+        {
+          "path": "r07_reference_sensitivity_proofs.01.b64",
+          "sha256": "99934f6bcec3e83603ff18ee35e6231db97ef62408ec5f9a9b30baa041ebda8b",
+          "bytes": 70579
+        }
+      ]
+    }
+  ]
+}
