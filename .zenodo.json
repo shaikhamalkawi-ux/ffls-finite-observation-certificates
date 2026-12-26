@@ -1,0 +1,15 @@
+{
+  "title": "Certified FFLS Endpoint-Repair Benchmark: General-purpose reproducibility release",
+  "version": "R09.1",
+  "creators": [{"name": "FFLS observation certificate research project"}],
+  "description": "General-purpose fixed-modal finite-support benchmark: 70 synthetic rational contracts, 56 frozen Sandia mathematical proof records, independent rational verifier, reusable JSON interface, CLI, browser tool and four synthetic domain templates. No new field experiments. Original software and synthetic content are CC0; the Sandia-derived proof dataset is separately attributed under CC BY 4.0, see benchmark/public_sandia/README.md. Raw and row-level measurement archives are not included.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": ["fully fuzzy linear systems", "open benchmark", "exact certificate", "rational verification", "endpoint repair", "reproducibility"],
+  "related_identifiers": [
+    {"identifier":"10.1109/ACCESS.2026.3742651","relation":"isSupplementTo","resource_type":"publication-article"},
+    {"identifier":"10.11578/3818365","relation":"isDerivedFrom","resource_type":"dataset"}
+  ],
+  "language": "eng"
+}
