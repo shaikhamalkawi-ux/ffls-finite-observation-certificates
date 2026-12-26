@@ -1,6 +1,8 @@
-# R09 — Certified FFLS Endpoint-Repair Benchmark
+# R09.1 — General-purpose Certified FFLS Endpoint-Repair Benchmark
 
-**New:** [70 certified synthetic contracts, exact proof trees, same-objective numerical comparisons, checker, and Python solver](benchmark/README.md). [Open the browser benchmark/custom solver](https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/benchmark.html). Numerical MILP matches all 126 tested synthetic and inherited Sandia contracts; the adapted coordinate-bisection baseline matches 82. All raw data remain at source; the original evidence and R07 protocol below are preserved. Cite the benchmark folder at this release commit; DOI not yet assigned.
+**R09.1 public reproducibility release** (no change to conference science): [benchmark, portable CLI, JSON schema and domain examples](benchmark/README.md) · [interactive tool](https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/benchmark.html) · [56 newly public frozen Sandia certificates](benchmark/public_sandia/README.md).
+
+The 70 synthetic contracts and 56 historical Sandia mathematical contracts are now independently checkable using only this repository: `python benchmark/replay_public.py` (standard library). The original 56 archives have byte-level SHA-256 verification. See the [license attribution](benchmark/public_sandia/README.md). The four non-PV templates are synthetic usability demonstrations, not new real-world experimental evidence. Cite this fixed release/commit; DOI pending until an actual archival record is issued.
 
 ---
 
@@ -29,4 +31,5 @@ Install requirements, download the four unchanged electrical inputs from [Sandia
     python src/make_r07_release.py
     node tests/test_r07_app.js
 
-The separate checkers validate the exact result, rather than accepting optimizer status. Public aggregate data: results/r07_public_summary.json. Exact logs, raw inputs, machine proof trees and row-level ledgers are in the private research package; reproduce them from public sources with provided scripts. Source rights remain with the source providers. Original software CC0. R07 protocol includes the post-audit sensitivity separately. No Qatar data included. Fixed-mode finite support result; no free/singular-modal, calibrated uncertainty or universal prediction claim.
+The separate checkers validate the exact result, rather than accepting optimizer status. Public aggregate data: results/r07_public_summary.json. The R09.1 public release includes the original 56 mathematical proof trees; raw inputs and row-level ledgers stay at their source or in the authorized research archive. Reconstruct the raw-stage results from source using the provided scripts. Source rights remain with the source providers. Original software CC0. R07 protocol includes the post-audit sensitivity separately. No Qatar data included. Fixed-mode finite support result; no free/singular-modal, calibrated uncertainty or universal prediction claim.
+
