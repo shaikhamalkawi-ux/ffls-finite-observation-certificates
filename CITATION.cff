@@ -1,14 +1,16 @@
 cff-version: 1.2.0
-message: "Cite this R09 release commit for the certified endpoint-repair benchmark and software, and the parent article for earlier verified cardinality."
-title: "Certified Endpoint Repair for Dependence-Preserving Fuzzy Linear Systems: An Open Benchmark and Photovoltaic Evidence"
+message: "Cite this R09.1 release commit for the certified endpoint-repair benchmark and software, and the parent article for earlier verified cardinality."
+title: "Certified FFLS Endpoint-Repair Benchmark: General-purpose reproducibility release"
 type: software
-version: "R09"
+version: "R09.1"
 date-released: 2026-12-27
 repository-code: "https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates"
 url: "https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/"
 authors:
   - name: "FFLS observation certificate research project"
-license: CC0-1.0
+license:
+  - CC0-1.0
+  - CC-BY-4.0
 references:
   - type: article
     title: "Verified Cardinality of Fully Fuzzy Linear Systems: A Certified Diagnostic Framework for Finite and Underdetermined Engineering Benchmarks"
@@ -70,3 +72,4 @@ references:
     doi: "10.11578/3818365"
     url: "https://data.openei.org/submissions/8378"
     year: 2015
+
