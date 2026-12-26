@@ -2,6 +2,10 @@
 
 This record replaces the separate submission supplement; the conference manuscript remains the primary scientific document. It points to the previously archived R07 results and original code. No new model fits, raw measurement files, author metadata, or private row ledgers have been added.
 
+## Public R09.1 update
+
+The 56 archived R07 mathematical input/proof records are now public under source attribution (CC BY); the complete 126 rational certificates can be checked with `python benchmark/replay_public.py` without access to the private Drive archive. See [public Sandia release](benchmark/public_sandia/README.md). This is a packaging and reuse update, not a new set of measurement experiments. The previously pinned manuscript and R07 record are unchanged.
+
 ## Reproduction of the reported evidence
 
 Use the immutable [R07 scientific snapshot](https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates/tree/373f1885d17fe040d47154a059c882f9401906cf) and [protocol](https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates/blob/373f1885d17fe040d47154a059c882f9401906cf/PROTOCOL_R07.md). Obtain the four electrical inputs from [Sandia PV-IV-EL (OEDI)](https://data.openei.org/submissions/8378), DOI 10.11578/3818365, CC BY 4.0; use the source fingerprints in the repository. Original project software is CC0. The EL images are not used.
