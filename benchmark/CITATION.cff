@@ -2,10 +2,12 @@ cff-version: 1.2.0
 message: "Cite this specific benchmark commit and the related original cardinality article. The release has no DOI yet."
 title: "Certified FFLS Endpoint-Repair Benchmark"
 type: software
-version: "R09"
+version: "R09.1"
 date-released: 2026-12-27
 authors:
   - name: "FFLS observation certificate research project"
 repository-code: "https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates"
-license: CC0-1.0
+license:
+  - CC0-1.0
+  - CC-BY-4.0
 url: "https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/benchmark.html"
