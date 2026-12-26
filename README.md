@@ -1,3 +1,9 @@
+# R09 — Certified FFLS Endpoint-Repair Benchmark
+
+**New:** [70 certified synthetic contracts, exact proof trees, same-objective numerical comparisons, checker, and Python solver](benchmark/README.md). [Open the browser benchmark/custom solver](https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/benchmark.html). Numerical MILP matches all 126 tested synthetic and inherited Sandia contracts; the adapted coordinate-bisection baseline matches 82. All raw data remain at source; the original evidence and R07 protocol below are preserved. Cite the benchmark folder at this release commit; DOI not yet assigned.
+
+---
+
 # Exact endpoint-repair certificates for dependence-preserving FFLS (R07)
 
 Research software release under Shaikha Malkawi's GitHub account. Parent article: [Verified Cardinality of Fully Fuzzy Linear Systems](https://doi.org/10.1109/ACCESS.2026.3742651). [Research app](https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/).
