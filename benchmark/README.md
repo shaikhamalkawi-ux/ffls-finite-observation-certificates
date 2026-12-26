@@ -10,7 +10,7 @@
 - `ffls_benchmark.py`: general finite-support fixed-modal solver with certified LP trees, numerical direct MILP and coordinate heuristic. Uses scipy and numpy. Any external case with failed reconstruction/caps is labeled unresolved. Not a general fuzzy arithmetic engine.
 - `benchmark_run.py`: generate and run corpus, optional `--r07-results PATH` with archived proof treedata.
 - `summary.json`, `unresolved.json`: final result counts, and explicit unresolved list (empty for this tested corpus).
-- Browser demo [custom solver](../app/benchmark.html): rational small-input oracle (1–2 coefficient dimensions, max 3 blocks of max 3 supports, vertex basis cap). Exact when enumeration completes or meets directed bound; cap = unresolved. Python supports higher dimensions; tested on anchored sparse synthetic examples, not dense general scaling.
+- Browser demo [custom solver](../app/benchmark.html): rational small-input oracle (1–2 coefficient dimensions, max 3 blocks of max 3 supports, 10,000-vertex-basis cap). Exact when enumeration completes or meets directed bound; cap = unresolved. Python supports higher dimensions; tested on anchored sparse synthetic examples, not dense general scaling.
 
 ```sh
 python -m pip install numpy scipy
