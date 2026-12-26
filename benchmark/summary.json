@@ -1,0 +1,109 @@
+{
+  "synthetic": {
+    "total": 70,
+    "milp_matches": 70,
+    "coordinate_matches": 54,
+    "max_milp_gap": 7.008282842946301e-16,
+    "max_coordinate_gap": 0.825000000100408,
+    "median_milp_s": 0.005061043999376125,
+    "median_coordinate_s": 0.03295901949968538,
+    "exact_nodes": 751
+  },
+  "unresolved": 0,
+  "real": {
+    "total": 56,
+    "milp_matches": 56,
+    "coordinate_matches": 28,
+    "max_milp_gap": 1.1709383462843448e-17,
+    "max_coordinate_gap": 0.006522866753486031,
+    "median_milp_s": 0.0035871424997822032,
+    "median_coordinate_s": 0.011821963500551647,
+    "exact_nodes": 348
+  },
+  "dimensions": {
+    "1": {
+      "total": 5,
+      "milp_matches": 5,
+      "coordinate_matches": 5,
+      "max_milp_gap": 0.0,
+      "max_coordinate_gap": 5.820766091346741e-11,
+      "median_milp_s": 0.0020234160001564305,
+      "median_coordinate_s": 0.005753381999966223,
+      "exact_nodes": 21
+    },
+    "2": {
+      "total": 13,
+      "milp_matches": 13,
+      "coordinate_matches": 10,
+      "max_milp_gap": 2.914335439641036e-16,
+      "max_coordinate_gap": 0.2000000000261934,
+      "median_milp_s": 0.004304889000195544,
+      "median_coordinate_s": 0.013033846000325866,
+      "exact_nodes": 77
+    },
+    "3": {
+      "total": 13,
+      "milp_matches": 13,
+      "coordinate_matches": 10,
+      "max_milp_gap": 2.220446049250313e-16,
+      "max_coordinate_gap": 0.825000000100408,
+      "median_milp_s": 0.0073814459992718184,
+      "median_coordinate_s": 0.027646282000205247,
+      "exact_nodes": 105
+    },
+    "4": {
+      "total": 13,
+      "milp_matches": 13,
+      "coordinate_matches": 9,
+      "max_milp_gap": 7.008282842946301e-16,
+      "max_coordinate_gap": 0.5999999999476131,
+      "median_milp_s": 0.005124579000039375,
+      "median_coordinate_s": 0.023577287000080105,
+      "exact_nodes": 129
+    },
+    "6": {
+      "total": 13,
+      "milp_matches": 13,
+      "coordinate_matches": 9,
+      "max_milp_gap": 2.220446049250313e-16,
+      "max_coordinate_gap": 0.1015555395300908,
+      "median_milp_s": 0.00583100000039849,
+      "median_coordinate_s": 0.035711831000298844,
+      "exact_nodes": 184
+    },
+    "8": {
+      "total": 13,
+      "milp_matches": 13,
+      "coordinate_matches": 11,
+      "max_milp_gap": 1.1102230246251565e-16,
+      "max_coordinate_gap": 0.0010862838650550766,
+      "median_milp_s": 0.004979932999049197,
+      "median_coordinate_s": 0.051010608000069624,
+      "exact_nodes": 235
+    }
+  },
+  "real_by_unit": {
+    "W": {
+      "total": 28,
+      "milp_matches": 28,
+      "coordinate_matches": 28,
+      "max_milp_gap": 0.0,
+      "max_coordinate_gap": 0.0,
+      "median_milp_s": 0.00267676099883829,
+      "median_coordinate_s": 0.010824140500517387,
+      "exact_nodes": 28
+    },
+    "ratio": {
+      "total": 28,
+      "milp_matches": 28,
+      "coordinate_matches": 0,
+      "max_milp_gap": 1.1709383462843448e-17,
+      "max_coordinate_gap": 0.006522866753486031,
+      "median_milp_s": 0.004363041500255349,
+      "median_coordinate_s": 0.01214772249932139,
+      "exact_nodes": 320
+    }
+  },
+  "zero": 38,
+  "positive": 32
+}
