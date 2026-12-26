@@ -1,9 +1,9 @@
 cff-version: 1.2.0
-message: "Cite this release commit for exact global endpoint-repair software, and the parent article for earlier verified cardinality."
-title: "Globally Certified Endpoint Repair of Dependence-Preserving Fuzzy Linear Systems"
+message: "Cite this R09 release commit for the certified endpoint-repair benchmark and software, and the parent article for earlier verified cardinality."
+title: "Certified Endpoint Repair for Dependence-Preserving Fuzzy Linear Systems: An Open Benchmark and Photovoltaic Evidence"
 type: software
-version: "R07"
-date-released: 2026-12-26
+version: "R09"
+date-released: 2026-12-27
 repository-code: "https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates"
 url: "https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/"
 authors:
