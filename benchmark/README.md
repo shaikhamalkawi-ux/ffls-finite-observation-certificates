@@ -1,11 +1,11 @@
-# Certified FFLS Endpoint-Repair Benchmark (R09)
+# Certified FFLS Endpoint-Repair Benchmark (R09.1 public reuse release)
 
 ## Cite and reuse
-**Ghassan Malkawi — FFLS observation certificate research project.** Certified FFLS Endpoint-Repair Benchmark, version R09 (2026-12-27). Cite the specific Git commit; no DOI assigned yet. Original source, synthetic examples and synthetic proof data: CC0-1.0. Sandia data retain their source terms, and raw measurements and private row ledgers are not included. No acceptance or external validation of the conference paper is implied.
+**Ghassan Malkawi — FFLS observation certificate research project.** Certified FFLS Endpoint-Repair Benchmark, version R09.1 (2026-12-27). Cite the specific Git commit; no DOI assigned yet. Original source, synthetic examples and synthetic proof data: CC0-1.0. Sandia derived mathematical records are separately attributed under CC BY 4.0; raw measurements and private row ledgers are not included. No acceptance or external validation of the conference paper is implied.
 
 ## What is here
 - `certified_cases.json`: 70 original rational synthetic contracts, their families, exact optimal radius/witness, complete rational proof tree, analytic labels where available. Each case is fixed-modal (the supplied mode need not arise from sample means). The 38 zero and 32 positive optima cover coefficient dimensions 1, 2, 3, 4, 6, 8. 17 unique, 10 four-solution, 10 infinite cases have analytic zero labels; one zero case is unlabeled. 18 analytically constructed positive cases are labeled no zero solution; remaining positive cases are certified by the computed value.
-- `synthetic_metrics.csv`: numerical MILP and coordinate-bisection on the same maximum endpoint-discrepancy objective, exact witness/reference value, node counts and times. `real_metrics.csv`: newly run comparisons against 56 frozen Sandia contracts (48 primary, eight reference sensitivities; not independent measurements). The original proof trees were independently replayed but no old model fits were repeated. Exact real input families remain in the authorized project archive; see the original public [scientific protocol](../CONFERENCE_REPRODUCIBILITY.md) for regeneration from the source. Real metrics are aggregate only.
+- `synthetic_metrics.csv`: numerical MILP and coordinate-bisection on the same maximum endpoint-discrepancy objective, exact witness/reference value, node counts and times. `real_metrics.csv`: newly run comparisons against 56 frozen Sandia contracts (48 primary, eight reference sensitivities; not independent measurements). The original proof trees were independently replayed but no old model fits were repeated. The 56 exact real input families and original proof trees are now public in [public_sandia](public_sandia/README.md). The original public [scientific protocol](../CONFERENCE_REPRODUCIBILITY.md) documents regeneration from raw public source files. Real metrics are aggregate only.
 - `verify.py`: optimizer-independent standard-library rational checker; verifies primal feasibility, dual signs/equalities, complete branching coverage, exact original-support corner extrema, and structural cardinality labels. Run Python without -O.
 - `ffls_benchmark.py`: general finite-support fixed-modal solver with certified LP trees, numerical direct MILP and coordinate heuristic. Uses scipy and numpy. Any external case with failed reconstruction/caps is labeled unresolved. Not a general fuzzy arithmetic engine.
 - `benchmark_run.py`: generate and run corpus, optional `--r07-results PATH` with archived proof treedata.
@@ -34,3 +34,23 @@ All numerical methods are scored by the *same* max absolute endpoint error, chec
 
 ## Mathematical decision
 For each fixed contract, compare exact minimum E* with a pre-specified tolerance tau. For several admissible measurement conventions, all-compatible iff tau >= maximum radius; all-incompatible iff tau < minimum radius; else review the measurement construction. A compatible endpoint contract is not a physical safety or prediction guarantee.
+
+## General-purpose use (R09.1, no new large experiments)
+The mathematics only uses a fixed modal vector, nonnegative base half-widths, finite support vectors and target intervals in coherent units. No power-specific columns or assumptions are required. `contract.schema.json` documents the interchange format; `contract_cli.py` checks dimensions, ordered endpoints and rational-string inputs before solving. The four `domain_examples.json` templates demonstrate manufacturing, environmental monitoring, networks/operations and mechanical calibration, using invented small numbers; these are **not real-world validation datasets**. Unit labels are informative only. For physical or regulated decisions, the domain assumptions, calibrated uncertainty and externally supported tolerance need separate validation.
+
+```sh
+# In the repository root; stdlib-only proof replay (no private Drive access).
+python benchmark/replay_public.py --extract /tmp/ffls-sandia
+# Then rerun the benchmark's numerical baselines on all 126 mathematical inputs.
+python -m pip install -r benchmark/requirements.txt
+python benchmark/benchmark_run.py --r07-results /tmp/ffls-sandia
+# In a copy; this rewrites CSV/JSON and local timing fields.
+python benchmark/test_reuse.py
+```
+
+Copy one object (not the entire array) from domain_examples.json to my_contract.json or export your own JSON from the web interface. Then:
+```sh
+python benchmark/contract_cli.py solve my_contract.json --tau 1/4 --output certificate.json
+python benchmark/contract_cli.py verify certificate.json
+```
+The exact result contains rational bounds, widths, primal/dual proof nodes and decision; an unresolved bracket is not a global proof and exits with code 2. The Python solver may fail on large or ill-conditioned cases; the browser is limited to 1–2 coefficients and 10,000 bases. Browser input is processed locally and can be imported/exported as JSON; browser enumeration is not a full branch-proof file. Do not use Python with -O. No new empirical measurements or change to the R09 paper were made.
