@@ -11,26 +11,26 @@
 <header>
 <nav><a href="./">PV evidence explorer</a><a href="benchmark.html">Advanced benchmark &amp; JSON solver</a><a href="https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates">Source — Ghassan Malkawi</a></nav>
 <h1>Endpoint compatibility for engineers</h1>
-<p class="intro">Compare a certified minimum endpoint error with an acceptable tolerance. Use two real photovoltaic decision cases, or enter a small fixed-model contract in ordinary tables. No JSON or data upload is required.</p>
+<p class="intro">Compare a certified minimum endpoint error with an acceptable tolerance. Use photovoltaic and industrial calibration examples, or enter a small fixed-model contract in ordinary tables or an Excel/CSV file. No JSON or remote upload is required.</p>
 </header>
 <section class="panel" aria-labelledby="real-title"><h2 id="real-title">Real measurement examples</h2>
 <p id="source" class="subtle"></p>
-<div class="control-row"><div><label for="real-case">Case study</label><select id="real-case"></select></div><div class="narrow"><label for="real-tolerance">Example tolerance (W)</label><input id="real-tolerance" inputmode="decimal" value="4"></div></div>
+<div class="control-row"><div><label for="real-case">Case study</label><select id="real-case"></select></div><div class="narrow"><label for="real-tolerance">Example tolerance <span id="real-unit">(W)</span></label><input id="real-tolerance" inputmode="decimal" value="4"></div></div>
 <p id="real-question"></p><p id="real-note" class="subtle"></p>
-<div class="scroll"><table><thead><tr><th scope="col">Measurement contract</th><th scope="col">Minimum endpoint error (W)</th><th scope="col">Decision</th></tr></thead><tbody id="real-rows"></tbody></table></div>
+<div class="scroll"><table><thead><tr><th scope="col">Measurement contract</th><th scope="col">Minimum endpoint error <span id="real-table-unit">(W)</span></th><th scope="col">Decision</th></tr></thead><tbody id="real-rows"></tbody></table></div>
 <div id="real-result" class="result" aria-live="polite"></div>
-<p class="subtle">Tolerances are illustrative, not calibrated safety or acceptance limits. If the contracts disagree, review the support/reference definition. These are exact stored mathematical results from the same cohort; they are not new measurements, prediction errors or a live re-fit.</p>
+<p class="subtle">Tolerances are illustrative, not calibrated safety or acceptance limits. If the contracts disagree, review the model or measurement definition. These are exact stored mathematical results; they are not prediction errors or a live re-fit.</p>
 <details><summary>Exact stored values and evidence</summary><div id="real-exact"></div><p><a id="metrics-link">Comparison records</a> · <a id="proof-link">Public certificate archives</a> · <a id="source-link">Original dataset</a></p></details>
 </section>
 <div class="custom-layout">
 <section class="panel" aria-labelledby="custom-title"><h2 id="custom-title">Enter your own model</h2><p class="subtle">Start with a known linear model. Enter the center and existing half-width of each coefficient. Then enter observed input vectors and target interval endpoints. This is a fixed-center interval diagnostic, not a raw I–V curve reader or a model fitter.</p>
-<div class="control-row"><div><label for="dimension">Number of coefficients</label><select id="dimension"><option value="1">1 coefficient</option><option value="2">2 coefficients</option></select></div><div><label for="unit">Response unit (label)</label><input id="unit" value="mm" maxlength="30"></div></div>
+<h3>Import a spreadsheet</h3><p class="subtle">Download the NIST three-load example, edit its values, then select your CSV or XLSX file. First worksheet only; values (not formulas). The imported table is editable here.</p><div class="actions"><button type="button" class="secondary small-btn" id="xlsx-template">Download Excel template</button><button type="button" class="light small-btn" id="csv-template">Download CSV template</button><button type="button" class="light small-btn" id="load-nist">Load NIST Excel example</button></div><label for="sheet-file">Import CSV or XLSX</label><input id="sheet-file" type="file" accept=".csv,.xlsx,text/csv,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"><p id="import-status" class="subtle" role="status" aria-live="polite">Files are read in this browser. Nothing is uploaded.</p><div class="divider"></div><div class="control-row"><div><label for="dimension">Number of coefficients</label><select id="dimension"><option value="1">1 coefficient</option><option value="2">2 coefficients</option></select></div><div><label for="unit">Response unit (label)</label><input id="unit" value="mm" maxlength="30"></div></div>
 <h3>Model coefficients</h3><div class="scroll"><table><thead><tr><th scope="col">Coefficient</th><th scope="col">Center (m)</th><th scope="col">Existing half-width (h)</th></tr></thead><tbody id="coeffs"></tbody></table></div>
 <h3>Observed groups</h3><p class="subtle">Each group has one target interval; rows in that group are observed joint input vectors, not independent ranges. Keep the same response units throughout.</p><div id="groups" class="groups"></div>
 <div class="actions"><button id="add-group" class="secondary small-btn" type="button">+ Add group</button><button id="reset" class="light small-btn" type="button">Reset complete example</button></div>
 </section>
 <section class="panel" aria-labelledby="decision-title"><h2 id="decision-title">Evaluate your tolerance</h2><p>Minimum endpoint error is the smallest error attainable by widening the coefficient intervals without moving their centers or shrinking existing widths.</p>
-<p id="synthetic-note" class="subtle">Initial inputs are a synthetic gauge example (two observed intervals around 10 mm); they are not a field experiment.</p>
+<p id="synthetic-note" class="subtle">The default inputs are a synthetic gauge example. The NIST import template contains three selected load levels, distinct from the 20-level stored result.</p>
 <label for="custom-tolerance">Allowed endpoint error</label><input id="custom-tolerance" value="0.25" inputmode="decimal">
 <div class="actions"><button id="solve" type="button">Check compatibility</button><button id="download" class="secondary" type="button" disabled>Export result (CSV)</button></div>
 <div id="custom-result" class="result" aria-live="polite"><div><span class="status neutral">Not yet evaluated</span><p>Enter a tolerance and click Check compatibility.</p></div></div>
@@ -39,7 +39,7 @@
 <p class="subtle">Browser limit: 1–2 coefficients, 1–3 groups, up to 3 input vectors per group, and 10,000 enumeration bases. A capped run may yield a bracket rather than an optimum. Larger contracts: <a href="https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates/tree/main/benchmark">Python solver and independent certificate checker</a>. The decision concerns endpoints only, not physical safety, calibration or future predictions.</p>
 </section>
 </div>
-<footer>Original software and synthetic demonstration: CC0; Sandia-derived records retain source attribution. No personal inputs leave this browser. <a href="benchmark.html">Open research benchmark</a>.</footer>
+<footer>Original software and synthetic demonstration: CC0; Sandia- and NIST-derived records retain source attribution. No personal inputs leave this browser. <a href="benchmark.html">Open research benchmark</a>.</footer>
 </main>
-<script src="r09_solver.js"></script><script src="engineer_logic.js"></script><script src="engineer_cases.js"></script><script src="engineer.js"></script>
+<script src="r09_solver.js"></script><script src="engineer_logic.js"></script><script src="engineer_cases.js"></script><script src="engineer_import.js"></script><script src="engineer_template.js"></script><script src="engineer.js"></script>
 </body></html>
