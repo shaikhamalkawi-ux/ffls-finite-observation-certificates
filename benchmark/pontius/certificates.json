@@ -1,0 +1,154 @@
+{
+  "linear_all": {
+    "k": 2,
+    "indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "mode": [
+      "57773/9500000",
+      "14405903/19950000"
+    ],
+    "width": [
+      "1847/7000000",
+      "0",
+      "0",
+      "0"
+    ],
+    "radius": "13799/3500000",
+    "radius_decimal": 0.003942571428571429,
+    "numerical_radius": 0.003942571428571429,
+    "dual": [
+      {
+        "row": "20:upper:contain",
+        "value": "-1"
+      },
+      {
+        "row": "nonnegative:2",
+        "value": "-1"
+      },
+      {
+        "row": "nonnegative:3",
+        "value": "-3"
+      }
+    ],
+    "nonnegative_witness": true,
+    "fit": "OLS on sweep 1, exact normal equations; envelopes use both sweeps"
+  },
+  "quadratic_all": {
+    "k": 3,
+    "indices": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+    ],
+    "mode": [
+      "18647/38000000",
+      "321391211/438900000",
+      "-4721/1463000"
+    ],
+    "width": [
+      "0",
+      "0",
+      "0",
+      "1303887/9143750000",
+      "0",
+      "73/8937500"
+    ],
+    "radius": "61845739/190190000000",
+    "radius_decimal": 0.0003251787107629213,
+    "numerical_radius": 0.00032517871076292125,
+    "dual": [
+      {
+        "row": "6:upper:reach",
+        "value": "-28/65"
+      },
+      {
+        "row": "9:upper:contain",
+        "value": "-1/2"
+      },
+      {
+        "row": "19:upper:reach",
+        "value": "-9/130"
+      },
+      {
+        "row": "nonnegative:4",
+        "value": "-9/100"
+      }
+    ],
+    "nonnegative_witness": true,
+    "fit": "OLS on sweep 1, exact normal equations; envelopes use both sweeps"
+  },
+  "linear_three": {
+    "k": 2,
+    "indices": [
+      1,
+      10,
+      20
+    ],
+    "mode": [
+      "57773/9500000",
+      "14405903/19950000"
+    ],
+    "width": [
+      "1847/7000000",
+      "0",
+      "0",
+      "0"
+    ],
+    "radius": "13799/3500000",
+    "radius_decimal": 0.003942571428571429,
+    "numerical_radius": 0.003942571428571429,
+    "dual": [
+      {
+        "row": "20:upper:contain",
+        "value": "-1"
+      },
+      {
+        "row": "nonnegative:2",
+        "value": "-1"
+      },
+      {
+        "row": "nonnegative:3",
+        "value": "-3"
+      }
+    ],
+    "nonnegative_witness": true,
+    "fit": "OLS on sweep 1, exact normal equations; envelopes use both sweeps"
+  }
+}
