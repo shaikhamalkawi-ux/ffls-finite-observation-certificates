@@ -1,3 +1,11 @@
+# R11 — Certified FFLS endpoint-repair research release
+
+**New independent industrial evidence:** [NIST Pontius load-cell calibration](benchmark/pontius/README.md), 40 observed deflections at 20 loads, two full fixed-center optimal radii and a three-load browser subset, all independently rational-certified. At illustrative tolerance 0.001 deflection units, the full linear contract (0.003942571) fails and the quadratic contract (0.000325179) meets it. The same endpoint diagnostic transfers beyond PV; the envelopes are retrospective, not calibrated uncertainty or a prediction claim.
+
+[Engineer application](https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/engineer.html) now includes three measured decision examples, editable tables, local CSV/XLSX template import, downloadable Excel/CSV templates, and CSV export. Templates accept 1–2 coefficients, 1–3 groups, 1–3 rows per group. First worksheet only, no formulas; no file upload to a server. Run `node app/test_import.js` and `node app/test_engineer.js`. The NIST full certificates are separate from the unchanged 126-case R09.1 benchmark. Cite the versioned research release using CITATION.cff; DOI deferred until acceptance. 
+
+---
+
 # R09.1 — General-purpose Certified FFLS Endpoint-Repair Benchmark
 
 **R09.1 public reproducibility release** (no change to conference science): [benchmark, portable CLI, JSON schema and domain examples](benchmark/README.md) · [interactive tool](https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/benchmark.html) · [56 newly public frozen Sandia certificates](benchmark/public_sandia/README.md).
