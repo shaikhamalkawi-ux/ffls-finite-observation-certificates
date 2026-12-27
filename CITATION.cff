@@ -1,13 +1,26 @@
 cff-version: 1.2.0
-message: "Cite this R09.1 release commit for the certified endpoint-repair benchmark and software, and the parent article for earlier verified cardinality."
-title: "Certified FFLS Endpoint-Repair Benchmark: General-purpose reproducibility release"
+message: "Cite this R11 version for the research software and NIST endpoint audit. Cite the original datasets and the parent article where applicable. The conference manuscript is not yet published; no DOI has been issued for this release." 
+title: "Certified FFLS Endpoint-Repair Benchmark: R11 research release"
 type: software
-version: "R09.1"
+version: "R11"
 date-released: 2026-12-27
 repository-code: "https://github.com/shaikhamalkawi-ux/ffls-finite-observation-certificates"
-url: "https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/"
+url: "https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/engineer.html"
 authors:
-  - name: "FFLS observation certificate research project"
+  - family-names: Alsbakhi
+    given-names: Abdulhamid
+  - family-names: Malkawi
+    given-names: Ghassan
+  - family-names: Elsayed
+    given-names: Ahmed A.
+  - family-names: Alemu
+    given-names: Simachew
+  - family-names: Altigani
+    given-names: Abdelrahman
+  - family-names: Naserelden
+    given-names: Shiraz
+  - family-names: Elsersy
+    given-names: Mohamed
 license:
   - CC0-1.0
   - CC-BY-4.0
@@ -72,4 +85,11 @@ references:
     doi: "10.11578/3818365"
     url: "https://data.openei.org/submissions/8378"
     year: 2015
+
+  - type: data
+    title: "Pontius Load Cell Calibration"
+    authors:
+      - family-names: Pontius
+        given-names: P.
+    url: "https://itl.nist.gov/div898/strd/lls/data/Pontius.shtml"
 
