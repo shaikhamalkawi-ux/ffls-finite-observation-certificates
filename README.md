@@ -4,6 +4,8 @@
 
 The 70 synthetic contracts and 56 historical Sandia mathematical contracts are now independently checkable using only this repository: `python benchmark/replay_public.py` (standard library). The original 56 archives have byte-level SHA-256 verification. See the [license attribution](benchmark/public_sandia/README.md). The four non-PV templates are synthetic usability demonstrations, not new real-world experimental evidence. Cite this fixed release/commit; DOI pending until an actual archival record is issued.
 
+**R10 engineer mode:** [open the no-JSON interface](https://shaikhamalkawi-ux.github.io/ffls-finite-observation-certificates/app/engineer.html). Two real Sandia cases compare exact stored endpoint optima at editable illustrative tolerances (4 W support choice; 10 W reference rule). Enter a small fixed-model contract in tables of centers, existing half-widths, measured joint inputs and target endpoints; download a CSV result. The interface separates exact stored results from a fresh bounded small-contract solve. No new measurement experiment or DOI; the R09.1 mathematical release remains fixed.
+
 ---
 
 # Exact endpoint-repair certificates for dependence-preserving FFLS (R07)
